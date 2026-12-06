@@ -294,7 +294,7 @@ align-items:stretch
   }
 }
 </style>
-<style>.board-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:stretch}.board-card{display:grid;grid-template-columns:105px minmax(0,1fr);gap:14px;align-items:start;padding:16px;border:1px solid #d5e1ed;border-radius:12px;background:#fff;box-shadow:0 5px 16px rgba(30,70,90,.07);min-width:0}.board-card-photo{width:105px;height:130px;border-radius:7px;overflow:hidden;background:#f3f7fc;display:flex;align-items:center;justify-content:center;text-align:center}.board-card-photo img{width:100%;height:100%;object-fit:cover;object-position:center top}.board-card h3{margin:0 0 7px;font-size:1.05rem}.board-card-info{min-width:0}.board-card .board-role{margin-bottom:7px}.board-card-meta{font-size:.88rem;line-height:1.7;margin:4px 0;overflow-wrap:anywhere}.board-personal-link{display:inline-block;margin-top:10px;padding:7px 12px;border-radius:7px;background:var(--accent);color:#fff!important;text-decoration:none;font-weight:700;font-size:.9rem}.board-personal-link:hover{background:var(--accent2)}.member-profile[hidden]{display:none!important}@media(max-width:760px){.board-grid{grid-template-columns:1fr!important}.board-card{grid-template-columns:100px minmax(0,1fr)}.board-card-photo{width:100px;height:120px}}</style></head><body><header class="site-header">
+</head><style>.member-profile[hidden]{display:none!important}.member-profile .board-profile{max-width:100%;margin:0 auto 24px;padding:24px;border:1px solid #d5e1ed;border-radius:12px;background:#fff;box-shadow:0 5px 16px rgba(30,70,90,.07)}.member-profile .board-profile img{max-width:220px;height:auto;object-fit:contain}.member-profile .board-profile h3{font-size:1.5rem}.member-profile .board-profile p,.member-profile .board-profile li{line-height:1.85}.member-profile .board-profile .profile-fields{margin-top:18px}</style><body><header class="site-header">
 <div class="rls-site-banner"><a href="index.html" aria-label="Исследования России и Кавказа"><img src="../Banner.png" alt="Исследования России и Кавказа" fetchpriority="high"></a></div>
 
 <div class="container header-inner">
@@ -308,6 +308,109 @@ align-items:stretch
 <button class="menu-btn" aria-label="Меню">☰</button>
 <nav class="main-nav"></nav>
 </div>
-</header><main><section class="page-hero"><div class="container"><h1>Личная страница члена редколлегии</h1><p id="member-name"></p></div></section><section class="section"><div class="container content"><p><a href="editorial-board.html">Вернуться к редколлегии</a></p><div id="member-content"><section class="member-profile" data-member="1" hidden><article class="board-card"><div class="board-card-photo"><img src="1789329812647.jpg" alt="Мохаммадмехди Рубин" loading="lazy"></div><div class="board-card-info"><h3>Мохаммадмехди Рубин</h3><div class="board-role">Владелец лицензии и главный редактор</div><div class="board-card-meta"><strong>Организационная принадлежность:</strong> Независимый исследователь · Иран</div><div class="board-card-meta"><strong>Электронная почта:</strong> <span dir="ltr">mm.rubin@ut.ac.ir</span></div><a class="board-personal-link" href="profile.html?member=1">Личная страница</a></div></article></section>
-<section class="member-profile" data-member="2" hidden><article class="board-card"><div class="board-card-photo"><img src="../ثمین بابازاده.jpg" alt="Самин Бабазаде" loading="lazy"></div><div class="board-card-info"><h3>Самин Бабазаде</h3><div class="board-role">Член редакционной коллегии</div><div class="board-card-meta"><strong>Образование:</strong> Бакалавриат по русскому языку · Магистратура по регионоведению (Центральная Азия и Кавказ)</div><div class="board-card-meta"><strong>Университет:</strong> Бакалавриат — Гилянский университет · Магистратура — Тегеранский университет</div><div class="board-card-meta"><strong>Электронная почта:</strong> <span dir="ltr">sm.babaz@gmail.com</span></div><a class="board-personal-link" href="profile.html?member=2">Личная страница</a></div></article></section>
-<section class="member-profile" data-member="3" hidden><article class="board-card"><div class="board-card-photo"><img src="../homa.jpeg" alt="Хома Седг Алиша" loading="lazy"></div><div class="board-card-info"><h3>Хома Седг Алиша</h3><div class="board-role">Эксперт по вёрстке и переводу с русского языка</div><div class="board-card-meta"><strong>Образование:</strong> Бакалавриат по русскому языку</div><div class="board-card-meta"><strong>Электронная почта:</strong> <span dir="ltr">homaalishahsedgh@gmail.com</span></div><a class="board-personal-link" href="profile.html?member=3">Личная страница</a></div></article></section></div><p id="not-found" hidden>Профиль не найден.</p></div></section></main><footer></footer><script src="../assets/script.js"></script><style>.member-profile[hidden]{display:none!important}.member-profile .board-card{display:block;padding:24px;border:1px solid #d5e1ed;border-radius:12px;background:#fff}.member-profile .board-card-photo{width:170px;height:200px;margin:0 0 20px}.member-profile .board-card-info{font-size:1rem;line-height:1.9}.member-profile .board-card h3{font-size:1.35rem;margin-bottom:10px}</style><script>(function(){const id=Number(new URLSearchParams(location.search).get("member"));const all=[...document.querySelectorAll(".member-profile")];const item=all.find(x=>Number(x.dataset.member)===id);all.forEach(x=>x.hidden=x!==item);if(item){const h=item.querySelector("h3");document.getElementById("member-name").textContent=h?h.textContent:"";document.title=(h?h.textContent:"")+" | Личная страница члена редколлегии";}else document.getElementById("not-found").hidden=false;})();</script></body></html>
+</header><main><section class="page-hero"><div class="container"><h1>Личная страница члена редколлегии</h1><p id="member-name"></p></div></section><section class="section"><div class="container content"><p><a href="editorial-board.html">Вернуться к редколлегии</a></p><div id="member-content"><section class="member-profile" data-member="1" hidden><article class="board-profile">
+<div class="photo-logo-wrap">
+<div class="board-photo">
+<img src="1789329812647.jpg" alt="Мохаммадмехди Рубин">
+</div>
+<div class="university-logo-box" title="Тегеранский университет">
+<a href="https://ut.ac.ir/" target="_blank" rel="noopener">
+<img src="https://mohammadmahdirubin.github.io/RCSJournal/tehran-logo.png" alt="Тегеранский университет">
+</a>
+</div>
+</div>
+
+<div>
+<h3>Мохаммадмехди Рубин</h3>
+<div class="board-role">Владелец лицензии и главный редактор</div>
+<p class="board-meta">Преподаватель, переводчик и автор более 20 учебников русского языка. Исследователь и специалист по образовательному планированию в области русистики. Отвечает за общую политику, административное управление и научное направление журнала.</p>
+
+<div class="profile-fields"><div>
+<strong>Организационная принадлежность</strong>
+Независимый исследователь · Иран
+</div>
+<div>
+<strong>Специализация</strong>
+<br>Преподавание русского языка · Перевод · Образовательное планирование · Лингвистика
+</div>
+<div>
+<strong>Избранные научные достижения</strong>
+25 книг · 4 статьи
+</div>
+<div>
+<strong>ORCID</strong>
+<a href="https://orcid.org/0009-0004-8475-2804" target="_blank" rel="noopener">0009-0004-8475-2804</a>
+</div>
+<div><strong>Электронная почта</strong><a href="mailto:mm.rubin@ut.ac.ir">mm.rubin@ut.ac.ir</a></div>
+<div style="grid-column:1/-1">
+<strong>Членство</strong>
+<ul class="membership-list">
+<li>Член Немецкой ассоциации когнитивной лингвистики (DGKL/GCLA)</li>
+<li>Член Дома книги и литературы Ирана</li>
+<li>Член Ассоциации писателей «Сарай-е Ахле Галам»</li>
+<li>Член совета экспертов и рецензентов журнала CRE Университета Гранады, Испания</li>
+</ul></div></div>
+
+<div class="board-links">
+<a href="https://orcid.org/0009-0004-8475-2804" target="_blank" rel="noopener">ORCID</a>
+<a href="https://github.com/Mohammadmahdirubin" target="_blank" rel="noopener">GitHub</a>
+<a href="https://www.researchgate.net/profile/Mohammadmahdi-Rubin" target="_blank" rel="noopener">ResearchGate</a>
+<a href="mailto:mm.rubin@ut.ac.ir">Email</a>
+</div>
+</div>
+</article></section>
+<section class="member-profile" data-member="2" hidden><article class="board-profile female-profile" >
+<div class="photo-logo-wrap">
+<div class="board-photo">
+<img src="../ثمین بابازاده.jpg" alt="Самин Бабазаде" loading="lazy">
+</div>
+<div class="university-logo-box" title="Тегеранский университет">
+<a href="https://ut.ac.ir/" target="_blank" rel="noopener">
+<img src="https://mohammadmahdirubin.github.io/RCSJournal/tehran-logo.png" alt="Логотип Тегеранского университета">
+</a>
+</div></div>
+<div>
+<h3>Самин Бабазаде</h3>
+<div class="board-role">Член редакционной коллегии</div>
+<p class="board-meta">Журналист и исследователь информационно-аналитического агентства «Морур», Решт, Гилян.</p>
+<div class="profile-fields"><div><strong>Образование</strong>Бакалавриат по русскому языку · Магистратура по регионоведению (Центральная Азия и Кавказ)</div>
+<div><strong>Университет</strong>Бакалавриат — Гилянский университет · Магистратура — Тегеранский университет</div>
+<div><strong>Электронная почта</strong><a href="mailto:sm.babaz@gmail.com">sm.babaz@gmail.com</a></div>
+<div style="grid-column:1/-1"><strong>Членство</strong><ul class="membership-list"><li>Член Ассоциации Центральной Азии и Кавказа, Тегеранский университет</li><li>Член Национальной комплексной медиасистемы, раздел журналистов, Министерство культуры и исламской ориентации</li></ul></div>
+<div style="grid-column:1/-1"><strong>Деятельность</strong>Журналист и исследователь информационно-аналитического агентства «Морур», Решт, Гилян · Журналистика в культурной, социальной и экологической сферах.</div></div>
+<div class="board-links">
+<a href="https://www.linkedin.com/in/samin-babazadeh-403b801a7/?isSelfProfile=true" target="_blank" rel="noopener">LinkedIn</a>
+<a href="https://orcid.org/0009-0002-1639-1387" target="_blank" rel="noopener">ORCID</a>
+<a href="mailto:sm.babaz@gmail.com">Email</a>
+</div>
+</div>
+</article></section>
+<section class="member-profile" data-member="3" hidden><article class="board-profile female-profile">
+<div class="photo-logo-wrap">
+<div class="board-photo">
+<img src="../homa.jpeg" alt="Хома Седг Алиша" loading="lazy">
+</div>
+
+<div class="university-logo-box" title="Университет Аль-Захра">
+<a href="https://alzahra.ac.ir/" target="_blank" rel="noopener">
+<img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/AlzahraUniversityLogo.svg" alt="Логотип Университета Аль-Захра">
+</a>
+</div>
+</div>
+
+<div>
+<h3>Хома Седг Алиша</h3>
+<div class="board-role">Эксперт по вёрстке и переводу с русского языка</div>
+
+<p class="board-meta">Специалист по редактированию и переводу в журнале «Исследования России и Кавказа».</p>
+
+<div class="profile-fields"><div><strong>Образование</strong>Бакалавриат по русскому языку</div>
+<div><strong>Университет</strong>Университет Аль-Захра, Тегеран, Иран</div>
+<div><strong>Специализация</strong>Перевод детской литературы · преподавание русского языка</div>
+<div><strong>Электронная почта</strong><a href="mailto:homaalishahsedgh@gmail.com">homaalishahsedgh@gmail.com</a></div></div>
+
+<div class="board-links">
+<a href="mailto:homaalishahsedgh@gmail.com">Email</a>
+</div>
+</div>
+</article></section></div><p id="not-found" hidden>Профиль не найден.</p></div></section></main><footer></footer><script src="../assets/script.js"></script><script>(function(){const id=Number(new URLSearchParams(location.search).get("member"));const all=[...document.querySelectorAll(".member-profile")];const item=all.find(x=>Number(x.dataset.member)===id);all.forEach(x=>x.hidden=x!==item);if(item){const h=item.querySelector("h3");document.getElementById("member-name").textContent=h?h.textContent:"";}else document.getElementById("not-found").hidden=false;})();</script></body></html>

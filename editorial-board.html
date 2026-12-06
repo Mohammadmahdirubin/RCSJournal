@@ -313,7 +313,19 @@ html[lang="fa"] .board-section-title{text-align:center}
 html[lang="fa"] .board-profile{box-sizing:border-box;max-width:100%;margin-inline:auto}
 </style>
 
-</head>
+<style>
+.board-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:stretch}
+.board-card{display:grid;grid-template-columns:105px minmax(0,1fr);gap:14px;align-items:start;padding:16px;border:1px solid #d5e1ed;border-radius:12px;background:#fff;box-shadow:0 5px 16px rgba(30,70,90,.07);min-width:0}
+.board-card-photo{width:105px;height:130px;border-radius:7px;overflow:hidden;background:#f3f7fc;display:flex;align-items:center;justify-content:center;text-align:center}
+.board-card-photo img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.board-card h3{margin:0 0 7px;font-size:1.05rem}
+.board-card-info{min-width:0}.board-card .board-role{margin-bottom:7px}
+.board-card-meta{font-size:.88rem;line-height:1.7;margin:4px 0;overflow-wrap:anywhere}
+.board-personal-link{display:inline-block;margin-top:10px;padding:7px 12px;border-radius:7px;background:var(--accent);color:#fff!important;text-decoration:none;font-weight:700;font-size:.9rem}
+.board-personal-link:hover{background:var(--accent2)}
+.member-profile[hidden]{display:none!important}
+@media(max-width:760px){.board-grid{grid-template-columns:1fr!important}.board-card{grid-template-columns:100px minmax(0,1fr)}.board-card-photo{width:100px;height:120px}}
+</style></head>
 
 <body>
 
@@ -347,75 +359,8 @@ html[lang="fa"] .board-profile{box-sizing:border-box;max-width:100%;margin-inlin
      ========================= -->
 
 <h2 class="board-section-title">هیئت تحریریه ایران</h2>
-<article class="board-profile">
-<div class="photo-logo-wrap">
-<div class="board-photo">
-<img src="1789329812647.jpg" alt="محمدمهدی روبین">
-</div>
-<div class="university-logo-box" title="دانشگاه تهران">
-<a href="https://ut.ac.ir/" target="_blank" rel="noopener">
-<img src="https://mohammadmahdirubin.github.io/RCSJournal/tehran-logo.png" alt="دانشگاه تهران">
-</a>
-</div>
-</div>
-
-<div>
-<h3>محمدمهدی روبین</h3>
-<div class="board-role">صاحب امتیاز و مدیرمسئول</div>
-<p class="board-meta">مسئول سیاست‌گذاری کلی، مدیریت اجرایی و جهت‌گیری علمی نشریه.</p>
-
-<div class="profile-fields"><div>
-<strong>وابستگی سازمانی</strong>
-پژوهشگر مستقل · ایران
-</div>
-<div>
-<strong>حوزه تخصصی</strong>
-<br>آموزش زبان روسی · ترجمه · برنامه‌ریزی آموزشی · زبان‌شناسی
-</div>
-<div><strong>سوابق علمی منتخب</strong>۲۵ کتاب · ۴ مقاله</div>
-<div><strong>ایمیل</strong><a href="mailto:mm.rubin@ut.ac.ir">mm.rubin@ut.ac.ir</a></div>
-<div style="grid-column:1/-1">
-<strong>عضویت‌ها</strong>
-<ul class="membership-list">
-<li>عضو انجمن زبان‌شناسی شناختی آلمان (DGKL/GCLA)</li>
-<li>عضو خانه کتاب و ادبیات ایران</li>
-<li>عضو انجمن نویسندگان سرای اهل قلم</li>
-<li>عضو شورای کارشناسان و داوران نشریه CRE دانشگاه گرانادا، اسپانیا</li>
-</ul></div></div>
-<div class="board-links">
-<a href="https://orcid.org/0009-0004-8475-2804" target="_blank" rel="noopener">ORCID</a>
-<a href="https://github.com/Mohammadmahdirubin" target="_blank" rel="noopener">گیت‌هاب</a>
-<a href="https://www.researchgate.net/profile/Mohammadmahdi-Rubin" target="_blank" rel="noopener">ResearchGate</a>
-<a href="mailto:mm.rubin@ut.ac.ir">ایمیل</a>
-</div>
-</div>
-</article>
-<article class="board-profile female-profile" >
-<div class="photo-logo-wrap">
-<div class="board-photo">
-<img src="ثمین بابازاده.jpg" alt="ثمین بابازاده" loading="lazy">
-</div>
-<div class="university-logo-box" title="دانشگاه تهران">
-<a href="https://ut.ac.ir/" target="_blank" rel="noopener">
-<img src="https://mohammadmahdirubin.github.io/RCSJournal/tehran-logo.png" alt="لوگوی دانشگاه تهران">
-</a>
-</div></div>
-<div>
-<h3>ثمین بابازاده</h3>
-<div class="board-role">عضو هیئت تحریریه</div>
-<p class="board-meta">روزنامه‌نگار و پژوهشگر در پایگاه خبری تحلیلی مرور، رشت، گیلان.</p>
-<div class="profile-fields"><div><strong>تحصیلات</strong>کارشناسی زبان روسی · کارشناسی ارشد مطالعات منطقه‌ای (آسیای مرکزی و قفقاز)</div>
-<div><strong>دانشگاه</strong>کارشناسی دانشگاه گیلان. کارشناسی ارشد دانشگاه تهران</div>
-<div><strong>ایمیل</strong><a href="mailto:sm.babaz@gmail.com">sm.babaz@gmail.com</a></div>
-<div style="grid-column:1/-1"><strong>عضویت‌ها</strong><ul class="membership-list"><li>عضو انجمن آسیای مرکزی و قفقاز، دانشگاه تهران</li><li>عضو سامانه جامع رسانه‌های کشور، بخش خبرنگاران، وزارت فرهنگ و ارشاد</li></ul></div>
-<div style="grid-column:1/-1"><strong>فعالیت‌ها</strong>روزنامه‌نگار و پژوهشگر در پایگاه خبری تحلیلی مرور، رشت، گیلان · خبرنگاری در حوزه‌های فرهنگی، اجتماعی و محیط‌زیستی</div></div>
-<div class="board-links">
-<a href="https://www.linkedin.com/in/samin-babazadeh-403b801a7/?isSelfProfile=true" target="_blank" rel="noopener">لینکدین</a>
-<a href="https://orcid.org/0009-0002-1639-1387" target="_blank" rel="noopener">ORCID</a>
-<a href="mailto:sm.babaz@gmail.com">ایمیل</a>
-</div>
-</div>
-</article>
+<article class="board-card"><div class="board-card-photo"><img src="1789329812647.jpg" alt="محمدمهدی روبین" loading="lazy"></div><div class="board-card-info"><h3>محمدمهدی روبین</h3><div class="board-role">صاحب امتیاز و مدیرمسئول</div><div class="board-card-meta"><strong>وابستگی سازمانی:</strong> پژوهشگر مستقل · ایران</div><div class="board-card-meta"><strong>ایمیل:</strong> <span dir="ltr">mm.rubin@ut.ac.ir</span></div><a class="board-personal-link" href="profile.html?member=1">صفحه شخصی</a></div></article>
+<article class="board-card"><div class="board-card-photo"><img src="ثمین بابازاده.jpg" alt="ثمین بابازاده" loading="lazy"></div><div class="board-card-info"><h3>ثمین بابازاده</h3><div class="board-role">عضو هیئت تحریریه</div><div class="board-card-meta"><strong>تحصیلات:</strong> کارشناسی زبان روسی · کارشناسی ارشد مطالعات منطقه‌ای (آسیای مرکزی و قفقاز)</div><div class="board-card-meta"><strong>دانشگاه:</strong> کارشناسی دانشگاه گیلان. کارشناسی ارشد دانشگاه تهران</div><div class="board-card-meta"><strong>ایمیل:</strong> <span dir="ltr">sm.babaz@gmail.com</span></div><a class="board-personal-link" href="profile.html?member=2">صفحه شخصی</a></div></article>
 
 
 
@@ -432,23 +377,8 @@ html[lang="fa"] .board-profile{box-sizing:border-box;max-width:100%;margin-inlin
 
 
 
-<article class="board-profile">
-<div class="photo-logo-wrap"><div class="board-photo">محل درج عکس خانم نسترن خلردی</div></div>
-<div><h3>نسترن خلردی</h3><div class="board-role">عضو ایرانی هیئت تحریریه</div>
-<div class="profile-fields">
-<div><strong>وضعیت علمی</strong>دانشجوی دکتری زبان روسی</div>
-<div><strong>وابستگی دانشگاهی</strong>دانشگاه تهران</div>
-<div><strong>سمت دانشگاهی</strong>استاد مدعو دانشگاه مازندران</div>
-<div><strong>حوزه تخصصی</strong>—</div><div><strong>ایمیل</strong>—</div><div style="grid-column:1/-1"><strong>سوابق علمی منتخب</strong>—</div>
-</div></div></article>
-<article class="board-profile">
-<div class="photo-logo-wrap"><div class="board-photo">محل درج عکس دکتر عارف بیژن</div></div>
-<div><h3>دکتر عارف بیژن</h3><div class="board-role">عضو ایرانی هیئت تحریریه</div>
-<div class="profile-fields">
-<div><strong>عنوان علمی</strong>دکتر</div><div><strong>وابستگی سازمانی</strong>—</div><div><strong>حوزه تخصصی</strong>—</div>
-<div><strong>ایمیل</strong><a href="mailto:aref.bijan2018@gmail.com">aref.bijan2018@gmail.com</a></div>
-<div style="grid-column:1/-1"><strong>سوابق علمی منتخب</strong>—</div>
-</div><div class="board-links"><a href="mailto:aref.bijan2018@gmail.com">ایمیل</a></div></div></article>
+<article class="board-card"><div class="board-card-photo">نسترن خلردی</div><div class="board-card-info"><h3>نسترن خلردی</h3><div class="board-role">عضو ایرانی هیئت تحریریه</div><div class="board-card-meta"><strong>وابستگی دانشگاهی:</strong> دانشگاه تهران</div><a class="board-personal-link" href="profile.html?member=3">صفحه شخصی</a></div></article>
+<article class="board-card"><div class="board-card-photo">دکتر عارف بیژن</div><div class="board-card-info"><h3>دکتر عارف بیژن</h3><div class="board-role">عضو ایرانی هیئت تحریریه</div><div class="board-card-meta"><strong>عنوان علمی:</strong> دکتر</div><div class="board-card-meta"><strong>ایمیل:</strong> <span dir="ltr">aref.bijan2018@gmail.com</span></div><a class="board-personal-link" href="profile.html?member=4">صفحه شخصی</a></div></article>
 
 <!-- 1. Mohammadmahdi Rubin -->
 
@@ -510,22 +440,7 @@ html[lang="fa"] .board-profile{box-sizing:border-box;max-width:100%;margin-inlin
      ========================= -->
 
 <h2 class="board-section-title">هیئت تحریریه بین‌المللی</h2>
-<article class="board-profile international-profile">
-<div class="photo-logo-wrap"><div class="board-photo">محل درج عکس آرفَت بهات</div>
-<div class="university-logo-box" title="دانشگاه جواهر لعل نهرو"><a href="https://www.jnu.ac.in/" target="_blank" rel="noopener"><img src="https://mohammadmahdirubin.github.io/RCSJournal/jnu-logo.png" alt="لوگوی دانشگاه جواهر لعل نهرو"></a></div></div>
-<div><h3>آرفَت بهات (Arfat Bhat)</h3><div class="board-role">عضو هیئت تحریریه بین‌المللی · پژوهشگر دکتری</div>
-<p class="board-meta">پژوهشگر دکتری در مرکز مطالعات روسیه و آسیای مرکزی، دانشکده مطالعات بین‌الملل، دانشگاه جواهر لعل نهرو، دهلی نو، هند؛ پژوهشگر مهمان دانشگاه فرغانه، ازبکستان (از ۲۰۲۵).</p>
-<div class="profile-fields">
-<div><strong>وضعیت علمی</strong>پژوهشگر دکتری · ۲۰۲۱ تاکنون</div>
-<div><strong>وابستگی دانشگاهی</strong>مرکز مطالعات روسیه و آسیای مرکزی، دانشگاه جواهر لعل نهرو · هند</div>
-<div><strong>حوزه‌های پژوهشی</strong>ژئوپلیتیک منطقه اوراسیا با تمرکز بر جامعه، فرهنگ و سیاست در آسیای مرکزی و روسیه؛ سیاست خارجی کشورهای آسیای مرکزی و منطقه اوراسیا</div>
-<div><strong>تحصیلات</strong>کارشناسی ارشد علوم سیاسی، دانشگاه کشمیر (۲۰۱۲–۲۰۱۴)؛ کارشناسی آموزش، دانشگاه کشمیر (۲۰۰۹–۲۰۱۲)؛ کارشناسی ارشد فلسفه (MPhil)، مطالعات روسیه و آسیای مرکزی، دانشگاه جواهر لعل نهرو (۲۰۱۹–۲۰۲۱)</div>
-<div><strong>بورسیه و افتخارات</strong>بورسیه پژوهشی مولانا آزاد برای دانشجویان اقلیت، UGC (۲۰۲۲ تاکنون)؛ قبولی UGC-NET علوم سیاسی (۲۰۲۲)؛ آزمون صلاحیت ایالتی جامو و کشمیر، علوم سیاسی (۲۰۱۶)</div>
-<div><strong>فعالیت علمی</strong>هماهنگ‌کننده کشوری هند در مرکز همکاری هند–بریکس؛ پژوهشگر مهمان دانشگاه فرغانه، ازبکستان</div>
-<div style="grid-column:1/-1"><strong>آثار منتخب</strong>مقالات درباره سیاست آسیای مرکزی هند، روابط چین و قزاقستان، نفوذ روسیه و چین در آسیای مرکزی، ژئوپلیتیک چین و پیوندهای فرهنگی آسیای مرکزی و کشمیر؛ فصل کتاب «ظهور اژدها و بازی بزرگ جدید در آسیای مرکزی» (۲۰۲۰)</div>
-<div><strong>زبان‌ها</strong>انگلیسی، اردو، کشمیری، هندی و ازبکی</div>
-<div><strong>ایمیل</strong><a href="mailto:arfatbhat55@gmail.com">arfatbhat55@gmail.com</a></div>
-</div><div class="board-links"><a href="mailto:arfatbhat55@gmail.com">ایمیل</a><a href="https://www.jnu.ac.in/" target="_blank" rel="noopener">دانشگاه جواهر لعل نهرو</a></div></div></article>
+<article class="board-card"><div class="board-card-photo"><img src="https://mohammadmahdirubin.github.io/RCSJournal/jnu-logo.png" alt="لوگوی دانشگاه جواهر لعل نهرو" loading="lazy"></div><div class="board-card-info"><h3>آرفَت بهات (Arfat Bhat)</h3><div class="board-role">عضو هیئت تحریریه بین‌المللی · پژوهشگر دکتری</div><div class="board-card-meta"><strong>تحصیلات:</strong> کارشناسی ارشد علوم سیاسی، دانشگاه کشمیر (۲۰۱۲–۲۰۱۴)؛ کارشناسی آموزش، دانشگاه کشمیر (۲۰۰۹–۲۰۱۲)؛ کارشناسی ارشد فلسفه (MPhil)، مطالعات روسیه و آسیای مرکزی، دانشگاه جواهر لعل نهرو (۲۰۱۹–۲۰۲۱)</div><div class="board-card-meta"><strong>وابستگی دانشگاهی:</strong> مرکز مطالعات روسیه و آسیای مرکزی، دانشگاه جواهر لعل نهرو · هند</div><div class="board-card-meta"><strong>ایمیل:</strong> <span dir="ltr">arfatbhat55@gmail.com</span></div><a class="board-personal-link" href="profile.html?member=5">صفحه شخصی</a></div></article>
 
 
 
@@ -584,30 +499,7 @@ html[lang="fa"] .board-profile{box-sizing:border-box;max-width:100%;margin-inlin
 
 <h2 class="board-section-title">کارشناسان نشریه</h2>
 
-<article class="board-profile female-profile">
-<div class="photo-logo-wrap">
-<div class="board-photo">
-<img src="../homa.jpeg" alt="هما صدق علیشاه" loading="lazy">
-</div>
-<div class="university-logo-box" title="دانشگاه الزهرا">
-<a href="https://alzahra.ac.ir/" target="_blank" rel="noopener">
-<img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/AlzahraUniversityLogo.svg" alt="لوگوی دانشگاه الزهرا">
-</a>
-</div>
-</div>
-<div>
-<h3>هما صدق علیشاه</h3>
-<div class="board-role">کارشناس صفحه‌آرایی و ترجمه روسی</div>
-<p class="board-meta">مترجم کتاب کودک.</p>
-<div class="profile-fields"><div><strong>تحصیلات</strong>کارشناسی زبان روسی</div>
-<div><strong>دانشگاه</strong>دانشگاه الزهرا، تهران، ایران</div>
-<div><strong>حوزه تخصصی</strong>ترجمه ادبیات کودک · آموزش زبان روسی</div>
-<div><strong>ایمیل</strong><a href="mailto:homaalishahsedgh@gmail.com">homaalishahsedgh@gmail.com</a></div></div>
-<div class="board-links">
-<a href="mailto:homaalishahsedgh@gmail.com">ایمیل</a>
-</div>
-</div>
-</article>
+<article class="board-card"><div class="board-card-photo"><img src="../homa.jpeg" alt="هما صدق علیشاه" loading="lazy"></div><div class="board-card-info"><h3>هما صدق علیشاه</h3><div class="board-role">کارشناس صفحه‌آرایی و ترجمه روسی</div><div class="board-card-meta"><strong>تحصیلات:</strong> کارشناسی زبان روسی</div><div class="board-card-meta"><strong>دانشگاه:</strong> دانشگاه الزهرا، تهران، ایران</div><div class="board-card-meta"><strong>ایمیل:</strong> <span dir="ltr">homaalishahsedgh@gmail.com</span></div><a class="board-personal-link" href="profile.html?member=6">صفحه شخصی</a></div></article>
 
 
 </div>

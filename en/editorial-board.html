@@ -296,7 +296,7 @@ align-items:stretch
   }
 }
 </style>
-</head>
+<style>.board-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:stretch}.board-card{display:grid;grid-template-columns:105px minmax(0,1fr);gap:14px;align-items:start;padding:16px;border:1px solid #d5e1ed;border-radius:12px;background:#fff;box-shadow:0 5px 16px rgba(30,70,90,.07);min-width:0}.board-card-photo{width:105px;height:130px;border-radius:7px;overflow:hidden;background:#f3f7fc;display:flex;align-items:center;justify-content:center;text-align:center}.board-card-photo img{width:100%;height:100%;object-fit:cover;object-position:center top}.board-card h3{margin:0 0 7px;font-size:1.05rem}.board-card-info{min-width:0}.board-card .board-role{margin-bottom:7px}.board-card-meta{font-size:.88rem;line-height:1.7;margin:4px 0;overflow-wrap:anywhere}.board-personal-link{display:inline-block;margin-top:10px;padding:7px 12px;border-radius:7px;background:var(--accent);color:#fff!important;text-decoration:none;font-weight:700;font-size:.9rem}.board-personal-link:hover{background:var(--accent2)}.member-profile[hidden]{display:none!important}@media(max-width:760px){.board-grid{grid-template-columns:1fr!important}.board-card{grid-template-columns:100px minmax(0,1fr)}.board-card-photo{width:100px;height:120px}}</style></head>
 
 <body>
 
@@ -337,79 +337,8 @@ align-items:stretch
 
 
 <h2 class="board-section-title">Iranian Editorial Board</h2>
-<article class="board-profile">
-<div class="photo-logo-wrap">
-<div class="board-photo">
-<img src="1789329812647.jpg" alt="Mohammadmahdi Rubin">
-</div>
-<div class="university-logo-box" title="University of Tehran">
-<a href="https://ut.ac.ir/" target="_blank" rel="noopener">
-<img src="https://mohammadmahdirubin.github.io/RCSJournal/tehran-logo.png" alt="University of Tehran">
-</a>
-</div>
-</div>
-
-<div>
-<h3>Mohammadmahdi Rubin</h3>
-<div class="board-role">Owner and Managing Director</div>
-<p class="board-meta">Teacher, translator, and author of more than 20 Russian-language textbooks. Researcher and educational planner in Russian studies. Responsible for overall policy, executive management, and the journal’s academic direction.</p>
-
-<div class="profile-fields"><div>
-<strong>Institutional affiliation</strong>
-Independent researcher · Iran
-</div>
-<div>
-<strong>Specialization</strong>
-<br>Russian language education · Translation · Educational planning · Linguistics
-</div>
-<div>
-<strong>Selected academic record</strong>
-25 books · 4 articles
-</div>
-<div><strong>Email</strong><a href="mailto:mm.rubin@ut.ac.ir">mm.rubin@ut.ac.ir</a></div>
-<div style="grid-column:1/-1">
-<strong>Memberships</strong>
-<ul class="membership-list">
-<li>Member of the German Cognitive Linguistics Association (DGKL/GCLA)</li>
-<li>Member of the Iran Book and Literature House</li>
-<li>Member of the Saray-e Ahl-e Qalam Writers Association</li>
-<li>Member of the CRE Journal’s Board of Experts and Reviewers, University of Granada, Spain</li>
-</ul></div></div>
-
-<div class="board-links">
-<a href="https://orcid.org/0009-0004-8475-2804" target="_blank" rel="noopener">ORCID</a>
-<a href="https://github.com/Mohammadmahdirubin" target="_blank" rel="noopener">GitHub</a>
-<a href="https://www.researchgate.net/profile/Mohammadmahdi-Rubin" target="_blank" rel="noopener">ResearchGate</a>
-<a href="mailto:mm.rubin@ut.ac.ir">Email</a>
-</div>
-</div>
-</article>
-<article class="board-profile female-profile" >
-<div class="photo-logo-wrap">
-<div class="board-photo">
-<img src="../ثمین بابازاده.jpg" alt="Samin Babazadeh" loading="lazy">
-</div>
-<div class="university-logo-box" title="University of Tehran">
-<a href="https://ut.ac.ir/" target="_blank" rel="noopener">
-<img src="https://mohammadmahdirubin.github.io/RCSJournal/tehran-logo.png" alt="University of Tehran logo">
-</a>
-</div></div>
-<div>
-<h3>Samin Babazadeh</h3>
-<div class="board-role">Editorial Board Member</div>
-<p class="board-meta">Journalist and researcher at Moroor Analytical News Agency, Rasht, Gilan.</p>
-<div class="profile-fields"><div><strong>Education</strong>Bachelor’s in Russian Language · Master’s in Regional Studies (Central Asia and Caucasus)</div>
-<div><strong>University</strong>Bachelor’s — University of Guilan · Master’s — University of Tehran</div>
-<div><strong>Email</strong><a href="mailto:sm.babaz@gmail.com">sm.babaz@gmail.com</a></div>
-<div style="grid-column:1/-1"><strong>Memberships</strong><ul class="membership-list"><li>Member, Central Asia and Caucasus Association, University of Tehran</li><li>Member, National Comprehensive Media System, Journalists Section, Ministry of Culture and Islamic Guidance</li></ul></div>
-<div style="grid-column:1/-1"><strong>Activities</strong>Journalist and researcher at Moroor Analytical News Agency, Rasht, Gilan · Journalism in cultural, social, and environmental fields</div></div>
-<div class="board-links">
-<a href="https://www.linkedin.com/in/samin-babazadeh-403b801a7/?isSelfProfile=true" target="_blank" rel="noopener">LinkedIn</a>
-<a href="https://orcid.org/0009-0002-1639-1387" target="_blank" rel="noopener">ORCID</a>
-<a href="mailto:sm.babaz@gmail.com">Email</a>
-</div>
-</div>
-</article>
+<article class="board-card"><div class="board-card-photo"><img src="1789329812647.jpg" alt="Mohammadmahdi Rubin" loading="lazy"></div><div class="board-card-info"><h3>Mohammadmahdi Rubin</h3><div class="board-role">Owner and Managing Director</div><div class="board-card-meta"><strong>Institutional affiliation:</strong> Independent researcher · Iran</div><div class="board-card-meta"><strong>Email:</strong> <span dir="ltr">mm.rubin@ut.ac.ir</span></div><a class="board-personal-link" href="profile.html?member=1">Personal page</a></div></article>
+<article class="board-card"><div class="board-card-photo"><img src="../ثمین بابازاده.jpg" alt="Samin Babazadeh" loading="lazy"></div><div class="board-card-info"><h3>Samin Babazadeh</h3><div class="board-role">Editorial Board Member</div><div class="board-card-meta"><strong>Education:</strong> Bachelor’s in Russian Language · Master’s in Regional Studies (Central Asia and Caucasus)</div><div class="board-card-meta"><strong>University:</strong> Bachelor’s — University of Guilan · Master’s — University of Tehran</div><div class="board-card-meta"><strong>Email:</strong> <span dir="ltr">sm.babaz@gmail.com</span></div><a class="board-personal-link" href="profile.html?member=2">Personal page</a></div></article>
 
 
 
@@ -465,44 +394,12 @@ Independent researcher · Iran
      ========================= -->
 
 <h2 class="board-section-title">International Editorial Board</h2>
-<article class="board-profile female-profile international-profile">
-<div class="photo-logo-wrap">
-<div class="board-photo">
-<img src="../سالاپووا.jpg" alt="Olga Alexandrovna Solopova" loading="lazy">
-</div>
 
-<div class="university-logo-box" title="South Ural State University">
-<a href="https://www.susu.ru/" target="_blank" rel="noopener">
-<img src="../لوگو اورال - سالاپووا.png" alt="Logo of South Ural State University">
-</a>
-</div>
-</div>
 
-<div>
-<h3>Professor Olga Alexandrovna Solopova</h3>
-<div class="board-role">Responsible Editor for International Relations</div>
-<p class="board-meta">Doctor of Philological Sciences, Professor at the Department of Linguistics and International Communication, Moscow International University; Professor at the Department of Linguistics and Translation. Chief Researcher in the Office of Scientific and Innovation Activity. Specialist in political linguistics, discourse studies, and metaphorology.</p>
 
-<div class="profile-fields"><div><strong>Academic Degree</strong>Doctor of Philological Sciences · Professor</div>
-<div><strong>Organization</strong>Moscow International University; South Ural State University · Russia</div>
-<div><strong>Specialization</strong>Political Linguistics · Discourse Studies · Metaphorology</div>
-<div><strong>ORCID</strong><a href="https://orcid.org/0000-0003-4170-7267" target="_blank" rel="noopener">0000-0003-4170-7267</a></div>
-<div><strong>SPIN</strong>6589-5366</div>
-<div><strong>Scopus</strong>56642838600</div>
-<div><strong>Web of Science</strong>R-8524-2017</div>
-<div><strong>Email</strong><a href="mailto:solopovaoa@susu.ru">solopovaoa@susu.ru</a></div></div>
 
-<div class="board-links">
-<a href="mailto:solopovaoa@susu.ru">Email</a>
-<a href="https://orcid.org/0000-0003-4170-7267" target="_blank" rel="noopener">ORCID</a>
-</div>
-</div>
-</article>
 
-<article class="board-profile board-placeholder"><div class="photo-logo-wrap"><div class="board-photo" aria-label="Photo placeholder">Photo placeholder</div><div class="university-logo-box" aria-label="University logo placeholder">LOGO</div></div><div><h3>Member placeholder 3</h3><div class="board-role">Editorial board member</div><div class="profile-fields"><div><strong>Academic information</strong>To be completed</div></div></div></article>
-<article class="board-profile board-placeholder"><div class="photo-logo-wrap"><div class="board-photo" aria-label="Photo placeholder">Photo placeholder</div><div class="university-logo-box" aria-label="University logo placeholder">LOGO</div></div><div><h3>Member placeholder 4</h3><div class="board-role">Editorial board member</div><div class="profile-fields"><div><strong>Academic information</strong>To be completed</div></div></div></article>
-<article class="board-profile board-placeholder"><div class="photo-logo-wrap"><div class="board-photo" aria-label="Photo placeholder">Photo placeholder</div><div class="university-logo-box" aria-label="University logo placeholder">LOGO</div></div><div><h3>Member placeholder 5</h3><div class="board-role">Editorial board member</div><div class="profile-fields"><div><strong>Academic information</strong>To be completed</div></div></div></article>
-<article class="board-profile board-placeholder"><div class="photo-logo-wrap"><div class="board-photo" aria-label="Photo placeholder">Photo placeholder</div><div class="university-logo-box" aria-label="University logo placeholder">LOGO</div></div><div><h3>Member placeholder 6</h3><div class="board-role">Editorial board member</div><div class="profile-fields"><div><strong>Academic information</strong>To be completed</div></div></div></article>
+
 
 
 
@@ -532,71 +429,11 @@ Independent researcher · Iran
 
 <h2 class="board-section-title">Journal Experts</h2>
 
-<article class="board-profile female-profile">
-<div class="photo-logo-wrap">
-<div class="board-photo">
-<img src="../mehrnoush-firouzi.jpg" alt="Mehrnoush Firouzi" loading="lazy">
-</div>
-
-<div class="university-logo-box" title="Alzahra University">
-<a href="https://alzahra.ac.ir/" target="_blank" rel="noopener">
-<img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/AlzahraUniversityLogo.svg" alt="Logo of Alzahra University">
-</a>
-</div>
-</div>
-
-<div>
-<h3>Mehrnoush Firouzi</h3>
-<div class="board-role">Russian Section Expert of Russian and Caucasus Studies</div>
-
-<p class="board-meta">Master’s student in Russian Translation at Alzahra University, with academic and editorial experience in student publications, Russian-language student associations, editing, and publication management.</p>
-
-<div class="profile-fields"><div><strong>Academic Status</strong>Master’s student in Russian Translation</div>
-<div><strong>University</strong>Alzahra University · Iran</div>
-<div><strong>Bachelor’s Degree</strong>Bachelor’s degree Russian language, Alzahra University · 2021–2025</div>
-<div><strong>Academic Achievement</strong>Participant in the gifted students program · third place among entrants in 2021</div>
-<div><strong>Editorial and Organizational Experience</strong>Executive Secretary of the student publication “Shagh” in Russian and Persian (2022–2023) · Secretary of the Russian Language Student Association at Alzahra University (2023–2024) · Editor-in-Chief of the literary-cultural publication “Rahil” (2024–2025) · Member of the supervisory committee for elections of student publication executive secretaries (since 2023) · Student representative of Alzahra University publications at the “Titr 14” Festival (2025)</div>
-<div><strong>Editing Experience</strong>Editor of the student publications “Rahil” of Alzahra University and “Dialectic” of Khwarazmi University</div>
-<div><strong>Email</strong><a href="mailto:m.firoozi@student.alzahra.ac.ir">m.firoozi@student.alzahra.ac.ir</a></div>
-<div style="grid-column:1/-1"><strong>Professional Areas</strong>Russian Language and Translation · editing and proofreading · management and editing of student publications · publication coordination · university and student activities</div></div>
-
-<div class="board-links">
-<a href="mailto:m.firoozi@student.alzahra.ac.ir">Email</a>
-</div>
-</div>
-</article>
 
 
 
-<article class="board-profile female-profile">
-<div class="photo-logo-wrap">
-<div class="board-photo">
-<img src="../homa.jpeg" alt="Homa Sedgh Alisha" loading="lazy">
-</div>
 
-<div class="university-logo-box" title="Alzahra University">
-<a href="https://alzahra.ac.ir/" target="_blank" rel="noopener">
-<img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/AlzahraUniversityLogo.svg" alt="Logo of Alzahra University">
-</a>
-</div>
-</div>
-
-<div>
-<h3>Homa Sedgh Alisha</h3>
-<div class="board-role">Layout and Russian Translation Expert</div>
-
-<p class="board-meta">Specialist in editing and translation for Russian and Caucasus Studies.</p>
-
-<div class="profile-fields"><div><strong>Education</strong>Bachelor’s Degree in Russian Language</div>
-<div><strong>University</strong>Alzahra University, Tehran, Iran</div>
-<div><strong>Specialization</strong>Children’s Literature Translation · Russian Language Teaching</div>
-<div><strong>Email</strong><a href="mailto:homaalishahsedgh@gmail.com">homaalishahsedgh@gmail.com</a></div></div>
-
-<div class="board-links">
-<a href="mailto:homaalishahsedgh@gmail.com">Email</a>
-</div>
-</div>
-</article>
+<article class="board-card"><div class="board-card-photo"><img src="../homa.jpeg" alt="Homa Sedgh Alisha" loading="lazy"></div><div class="board-card-info"><h3>Homa Sedgh Alisha</h3><div class="board-role">Layout and Russian Translation Expert</div><div class="board-card-meta"><strong>Education:</strong> Bachelor’s Degree in Russian Language</div><div class="board-card-meta"><strong>University:</strong> Alzahra University, Tehran, Iran</div><div class="board-card-meta"><strong>Email:</strong> <span dir="ltr">homaalishahsedgh@gmail.com</span></div><a class="board-personal-link" href="profile.html?member=3">Personal page</a></div></article>
 
 
 </div>

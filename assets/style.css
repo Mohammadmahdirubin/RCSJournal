@@ -1504,3 +1504,16 @@ body{background:#ffffff!important}
 .home .feature-grid article,.home .policy-card,.home .card{background:#f2e6d6!important}
 .academic-table{background:#f2e6d6!important}
 .academic-table th,.academic-table tr:nth-child(even) td{background:#f2e6d6!important}
+
+
+/* User's final request: remove cream styling everywhere; use white backgrounds and boxes */
+:root{--paper:#fff!important;--alt:#fff!important;--white:#fff!important;--soft:#fff!important}
+html,body,main,.hero,.page-hero,.section,.section.alt,.notice,.rls-site-banner,.site-header,.site-nav-top,
+.hero .lead,.feature-grid article,.policy-card,.card-grid .card,.journal-card,.home .feature-grid article,
+.home .policy-card,.home .card,.academic-table,.academic-table th,.academic-table tr:nth-child(even) td,
+.site-header .nav-submenu,.site-header .header-language-switcher,
+.site-nav-top .main-nav,.site-nav-top .main-nav .nav-submenu,
+html.nav-open .site-nav-top .main-nav,body.nav-open .site-nav-top .main-nav,
+html.nav-open .site-header .header-inner>.main-nav,body.nav-open .site-header .header-inner>.main-nav{
+ background-color:#fff!important;
+}

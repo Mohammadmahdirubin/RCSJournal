@@ -118,6 +118,7 @@ const initRLS=()=>{
   const inRu=path.includes('/ru/');
   const lang=inEn?'en':inRu?'ru':'fa';
   const root=inEn||inRu?'../':'';
+  const langUrls=inEn?{fa:'../index.html',en:'index.html',ru:'../ru/index.html'}:inRu?{fa:'../index.html',en:'../en/index.html',ru:'index.html'}:{fa:'index.html',en:'en/index.html',ru:'ru/index.html'};
   const file=(path.split('/').pop()||'index.html').toLowerCase();
   const asset=name=>root+encodeURI(name);
   const header=document.querySelector('.site-header');

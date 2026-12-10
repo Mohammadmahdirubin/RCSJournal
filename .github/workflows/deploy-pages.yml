@@ -41,8 +41,8 @@ jobs:
               rel = '../' if page.parent != root else ''
               script_path = rel + 'assets/script.js'
               style_path = rel + 'assets/style.css'
-              script_pattern = re.compile(r'((?:\.\./)*assets/script\.js)(?:\\?[^"\\']*)?')
-              style_pattern = re.compile(r'((?:\.\./)*assets/style\.css)(?:\\?[^"\\']*)?')
+          script_pattern = re.compile(r'((?:\.\./)*assets/script\.js)(\?[^"]*)?')
+          style_pattern = re.compile(r'((?:\.\./)*assets/style\.css)(\?[^"]*)?')
               if script_pattern.search(text):
                   text = script_pattern.sub(script_path + '?v=' + version, text)
               else:

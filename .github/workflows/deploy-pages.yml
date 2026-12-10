@@ -33,7 +33,7 @@ jobs:
           from pathlib import Path
           import re
           root = Path('.')
-          version = 'rcs-fullwidth-header-blue-footer-20261211'
+          version = 'rcs-restore-cream-style-20261211'
           pages = list(root.rglob('*.html'))
           missing_header = []
           for page in pages:

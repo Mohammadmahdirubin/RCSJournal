@@ -47,12 +47,12 @@ jobs:
                   text = script_pattern.sub(script_path + '?v=' + version, text)
               else:
                   tag = '<script src="' + script_path + '?v=' + version + '"></script>'
-                  text = re.sub(r'</body>', tag + '\\n</body>', text, count=1, flags=re.I)
+                  text = re.sub(r'</body>', tag + '</body>', text, count=1, flags=re.I)
               if style_pattern.search(text):
                   text = style_pattern.sub(style_path + '?v=' + version, text)
               else:
                   tag = '<link rel="stylesheet" href="' + style_path + '?v=' + version + '">'
-                  text = re.sub(r'</head>', tag + '\\n</head>', text, count=1, flags=re.I)
+                  text = re.sub(r'</head>', tag + '</head>', text, count=1, flags=re.I)
               if 'class="site-header"' not in text and "class='site-header'" not in text:
                   header = '<header class="site-header"><div class="header-inner"><button class="menu-btn" type="button" aria-label="Menu">☰</button><nav class="main-nav"></nav></div></header>'
                   text = re.sub(r'(<body\b[^>]*>)', r'\1' + header, text, count=1, flags=re.I)

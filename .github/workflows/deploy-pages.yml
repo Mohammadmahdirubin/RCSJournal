@@ -27,6 +27,39 @@ jobs:
         uses: actions/configure-pages@v5
         with:
           enablement: true
+      - name: Apply shared header and footer assets to every page
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          root = Path('.')
+          version = 'rcs-global-header-footer-20261210'
+          pages = list(root.rglob('*.html'))
+          missing_header = []
+          for page in pages:
+              text = page.read_text(encoding='utf-8')
+              rel = '../' if page.parent != root else ''
+              script_path = rel + 'assets/script.js'
+              style_path = rel + 'assets/style.css'
+              script_pattern = re.compile(r'((?:\.\./)*assets/script\.js)(?:\\?[^"\\']*)?')
+              style_pattern = re.compile(r'((?:\.\./)*assets/style\.css)(?:\\?[^"\\']*)?')
+              if script_pattern.search(text):
+                  text = script_pattern.sub(script_path + '?v=' + version, text)
+              else:
+                  tag = '<script src="' + script_path + '?v=' + version + '"></script>'
+                  text = re.sub(r'</body>', tag + '\\n</body>', text, count=1, flags=re.I)
+              if style_pattern.search(text):
+                  text = style_pattern.sub(style_path + '?v=' + version, text)
+              else:
+                  tag = '<link rel="stylesheet" href="' + style_path + '?v=' + version + '">'
+                  text = re.sub(r'</head>', tag + '\\n</head>', text, count=1, flags=re.I)
+              if 'class="site-header"' not in text and "class='site-header'" not in text:
+                  missing_header.append(str(page))
+              page.write_text(text, encoding='utf-8')
+          print(f'Updated shared CSS/JS cache references on {len(pages)} HTML pages.')
+          if missing_header:
+              print('Pages without the shared header container:', ', '.join(missing_header))
+          PY
       - name: Upload website files
         uses: actions/upload-pages-artifact@v3
         with:

@@ -188,7 +188,7 @@ const initRLS=()=>{
       bannerPreload=document.createElement('link');
       bannerPreload.rel='preload';
       bannerPreload.as='image';
-      bannerPreload.href=asset('Banner.png');
+      bannerPreload.href=asset('Header1.jpg');
       bannerPreload.setAttribute('data-rls-banner-preload','1');
       document.head.appendChild(bannerPreload);
     }
@@ -198,7 +198,7 @@ const initRLS=()=>{
     bannerLink.href=langUrls[lang];
     bannerLink.setAttribute('aria-label',lang==='ru'?'Исследования России и Кавказа':lang==='en'?'Russian and Caucasus Studies':'مطالعات روسیه و قفقاز');
     const image=document.createElement('img');
-    image.src=asset('Banner.png');
+    image.src=asset('Header1.jpg');
     image.alt=lang==='ru'?'Исследования России и Кавказа':'Russian and Caucasus Studies Journal';
     image.loading='eager';
     image.fetchPriority='high';

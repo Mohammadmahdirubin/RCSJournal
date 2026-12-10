@@ -63,7 +63,7 @@ jobs:
                       text = re.sub(r'</body>', footer + '</body>', text, count=1, flags=re.I)
                   else:
                       text += footer
-          page.write_text(text, encoding='utf-8')
+              page.write_text(text, encoding='utf-8')
           print(f'Updated shared CSS/JS cache references on {len(pages)} HTML pages.')
           if missing_header:
               print('Inserted shared header containers on:', ', '.join(missing_header))

@@ -1575,3 +1575,9 @@ footer .rls-footer-official-logo span{display:block!important;max-width:82px!imp
  .site-header .nav-submenu{position:static!important;box-shadow:none!important;background:#fff!important;}
  .site-header .nav-submenu a{border-bottom:1px solid #eee3d2!important;}
 }
+
+
+/* Editorial board: restore single-column cards on mobile only; keep desktop two-column layout */
+@media(max-width:700px){
+ .board-grid{grid-template-columns:1fr!important;gap:14px!important}
+}

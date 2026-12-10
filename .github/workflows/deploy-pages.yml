@@ -33,7 +33,7 @@ jobs:
           from pathlib import Path
           import re
           root = Path('.')
-          version = 'rcs-restore-cream-style-20261211'
+          version = 'rcs-white-cream-header-footer-20261211'
           pages = list(root.rglob('*.html'))
           missing_header = []
           for page in pages:
@@ -57,7 +57,7 @@ jobs:
                   header = '<header class="site-header"><div class="header-inner"><button class="menu-btn" type="button" aria-label="Menu">☰</button><nav class="main-nav"></nav></div></header>'
                   text = re.sub(r'(<body\b[^>]*>)', r'\1' + header, text, count=1, flags=re.I)
                   missing_header.append(str(page))
-              footer_fallback = """<footer class="rcs-footer-fallback" style="display:block!important;background:#123c7a!important;color:#fff!important;padding:28px 20px!important;border-top:3px solid #60a5fa!important;text-align:center!important;clear:both!important"><div style="max-width:1200px;margin:auto"><strong>مطالعات روسیه و قفقاز (RCS) | Russian and Caucasus Studies</strong><p>نشریه علمی دو‌فصلنامه | Biannual scholarly journal</p><p>ناشر و مدیرمسئول: محمدمهدی روبین | Publisher &amp; Managing Editor: Mohammadmahdi Rubin</p><p>پروانه انتشار وزارت فرهنگ و ارشاد اسلامی: ۹۸۳۶۷ | Ministry License No. 98367</p><p>تاریخ مجوز: ۱۴۰۴/۰۸/۰۵ | License date: 2025/10/27</p><p>تهران، امیرآباد شمالی | North Amirabad, Tehran, Iran · mm.rubin@ut.ac.ir</p></div></footer>"""
+              footer_fallback = """<footer class="rcs-footer-fallback" style="display:block!important;width:100%!important;background:#d8c3a2!important;color:#30271e!important;padding:30px 20px!important;border-top:4px solid #8b6a43!important;text-align:center!important;clear:both!important"><div style="max-width:1200px;margin:auto"><strong>مطالعات روسیه و قفقاز (RCS) | Russian and Caucasus Studies</strong><p>نشریه علمی دو‌فصلنامه | Biannual scholarly journal</p><p>ناشر و مدیرمسئول: محمدمهدی روبین | Publisher &amp; Managing Editor: Mohammadmahdi Rubin</p><p>پروانه انتشار وزارت فرهنگ و ارشاد اسلامی: ۹۸۳۶۷ | Ministry License No. 98367</p><p>تاریخ مجوز: ۱۴۰۴/۰۸/۰۵ | License date: 2025/10/27</p><p>تهران، امیرآباد شمالی | North Amirabad, Tehran, Iran · mm.rubin@ut.ac.ir</p></div></footer>"""
               if re.search(r'<footer\b[^>]*>\s*</footer>', text, flags=re.I|re.S):
                   text = re.sub(r'<footer\b[^>]*>\s*</footer>', footer_fallback, text, count=1, flags=re.I|re.S)
               elif not re.search(r'<footer\b', text, flags=re.I):

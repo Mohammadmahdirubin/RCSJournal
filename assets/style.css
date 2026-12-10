@@ -210,8 +210,14 @@ footer .rls-footer-official-logo span{font-size:11px;font-weight:700;line-height
  .rls-site-banner img{height:78px;max-height:78px}
  html.nav-open .site-header .header-inner>.main-nav,body.nav-open .site-header .header-inner>.main-nav{max-height:calc(100dvh - 52px)}
 }
-/* Absolute surface rule: no cream, beige, or tinted page/card backgrounds */
+/* White page canvas; warm cream highlights only key information boxes */
 html,body,main,.hero,.page-hero,.section,.section.alt,.notice,.content,.rls-site-banner,.site-header,
 .hero .lead,.language-notice,.feature-grid article,.policy-card,.card,.journal-card,.academic-table,
 .academic-table th,.academic-table td,.nav-submenu,.header-language-switcher,
 html.nav-open .main-nav,body.nav-open .main-nav{background-color:#fff}
+.notice,.language-notice,.policy-card,.journal-card,.article-byline,.citation-box,.side-card{background:#f5eadb!important;border-color:#e5d2b8!important}
+.notice{border-inline-start-color:#b98235!important}
+.policy-card,.journal-card,.side-card{box-shadow:0 5px 18px rgba(90,60,25,.08)}
+.site-header{display:block!important;visibility:visible!important}
+.rls-site-banner{display:block!important;visibility:visible!important}
+body>footer{display:block!important;visibility:visible!important;min-height:180px;background:var(--accent2)!important;color:#fff!important}

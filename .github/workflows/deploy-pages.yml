@@ -41,8 +41,8 @@ jobs:
               rel = '../' * len(page.parent.parts)
               script_path = rel + 'assets/script.js'
               style_path = rel + 'assets/style.css'
-          script_pattern = re.compile(r'((?:\.\./)*assets/script\.js)(\?[^"]*)?')
-          style_pattern = re.compile(r'((?:\.\./)*assets/style\.css)(\?[^"]*)?')
+              script_pattern = re.compile(r'((?:\.\./)*assets/script\.js)(\?[^\"]*)?')
+              style_pattern = re.compile(r'((?:\.\./)*assets/style\.css)(\?[^\"]*)?')
               if script_pattern.search(text):
                   text = script_pattern.sub(script_path + '?v=' + version, text)
               else:
@@ -55,7 +55,7 @@ jobs:
                   text = re.sub(r'</head>', tag + '\\n</head>', text, count=1, flags=re.I)
               if 'class="site-header"' not in text and "class='site-header'" not in text:
                   header = '<header class="site-header"><div class="header-inner"><button class="menu-btn" type="button" aria-label="Menu">☰</button><nav class="main-nav"></nav></div></header>'
-                  text = re.sub(r'(<body\\b[^>]*>)', r'\\1' + header, text, count=1, flags=re.I)
+                  text = re.sub(r'(<body\b[^>]*>)', r'\1' + header, text, count=1, flags=re.I)
                   missing_header.append(str(page))
               page.write_text(text, encoding='utf-8')
           print(f'Updated shared CSS/JS cache references on {len(pages)} HTML pages.')

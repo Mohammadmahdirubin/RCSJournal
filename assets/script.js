@@ -332,7 +332,7 @@ html.nav-open .site-header .main-nav .nav-submenu,body.nav-open .site-header .ma
     const style=document.createElement('style');
     style.id='rls-runtime-style';
     style.textContent=`
-:root{--paper:#f2e6d6!important}
+:root{--paper:#ffffff!important}
 html,body{background:#ffffff!important}
 .site-header{background:#ffffff!important;box-shadow:none!important}
 .rls-site-banner{background:#ffffff!important}

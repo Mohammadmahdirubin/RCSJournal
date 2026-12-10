@@ -164,6 +164,7 @@ const initRLS=()=>{
 
   // Keep navigation inside the sticky site header so desktop dropdowns share its stacking context.
   if(header){
+    header.querySelectorAll('.rls-site-banner').forEach(el=>el.remove());
     const inner=header.querySelector('.header-inner');
     if(inner){
       inner.querySelectorAll('.brand').forEach(el=>el.remove());
@@ -189,7 +190,20 @@ const initRLS=()=>{
       bannerPreload.setAttribute('data-rls-banner-preload','1');
       document.head.appendChild(bannerPreload);
     }
-    // The banner is present in the HTML, so it remains visible if scripts fail.
+    const banner=document.createElement('div');
+    banner.className='rls-site-banner';
+    const bannerLink=document.createElement('a');
+    bannerLink.href=langUrls[lang];
+    bannerLink.setAttribute('aria-label',lang==='ru'?'Исследования России и Кавказа':lang==='en'?'Russian and Caucasus Studies':'مطالعات روسیه و قفقاز');
+    const image=document.createElement('img');
+    image.src=asset('Header1.jpg');
+    image.alt=lang==='ru'?'Исследования России и Кавказа':'Russian and Caucasus Studies Journal';
+    image.loading='eager';
+    image.fetchPriority='high';
+    image.decoding='async';
+    bannerLink.appendChild(image);
+    banner.appendChild(bannerLink);
+    header.insertBefore(banner,header.firstChild);
   }
 
   // Keep the current appearance, but let below-the-fold images load on demand.

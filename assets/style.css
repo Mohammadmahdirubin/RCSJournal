@@ -400,3 +400,30 @@ body>footer .rls-footer-official-logo span{
   body>footer .rls-footer-official-logos{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:18px 12px!important}
   body>footer .rls-footer-official-logo{max-width:150px!important}
 }
+
+
+/* Restore the original natural banner dimensions: full available width, original image ratio. */
+.site-header{width:100%!important;max-width:100%!important;margin:0!important;padding:0!important;overflow:visible!important}
+.site-header>.rls-site-banner,
+.site-header .rls-site-banner{
+  position:relative!important;
+  left:auto!important;
+  transform:none!important;
+  width:100%!important;
+  max-width:100%!important;
+  height:auto!important;
+  min-height:0!important;
+  margin:0!important;
+  padding:0!important;
+  overflow:hidden!important;
+  background:#fff!important;
+  line-height:0!important;
+}
+.site-header>.rls-site-banner>a,
+.site-header .rls-site-banner>a{
+  display:block!important;width:100%!important;max-width:100%!important;height:auto!important;margin:0!important;padding:0!important;line-height:0!important;
+}
+.site-header>.rls-site-banner img,
+.site-header .rls-site-banner img{
+  display:block!important;width:100%!important;max-width:100%!important;height:auto!important;max-height:none!important;min-height:0!important;margin:0!important;padding:0!important;object-fit:contain!important;object-position:center center!important;
+}

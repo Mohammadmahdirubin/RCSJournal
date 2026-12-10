@@ -164,6 +164,39 @@ const initRLS=()=>{
     window.addEventListener('pagehide',closeNavGroups);
   }
 
+  // Place the complete navigation bar above the journal banner/header on every language page.
+  if(header && nav && !nav.closest('.site-nav-top')){
+    const topbar=document.createElement('div');
+    topbar.className='site-nav-top';
+    topbar.setAttribute('role','navigation');
+    const menuButton=header.querySelector('.menu-btn');
+    if(menuButton)topbar.appendChild(menuButton);
+    topbar.appendChild(nav);
+    header.parentNode.insertBefore(topbar,header);
+    if(!document.getElementById('rcs-nav-above-header-style')){
+      const topStyle=document.createElement('style');
+      topStyle.id='rcs-nav-above-header-style';
+      topStyle.textContent=`
+        .site-nav-top{position:relative;z-index:110;background:#faf7ec;border-bottom:1px solid #d4e0ef;width:100%;padding:0 20px;display:flex;align-items:center;justify-content:center;gap:12px;box-sizing:border-box}
+        .site-nav-top .menu-btn{display:none}
+        .site-nav-top .main-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(7px,1.1vw,15px);font-size:12px}
+        .site-nav-top .main-nav>a,.site-nav-top .main-nav summary{padding:10px 0;white-space:nowrap}
+        .site-nav-top .main-nav .nav-submit{padding:7px 12px}
+        .site-header{position:relative;top:auto}
+        @media(max-width:900px){
+          .site-nav-top{justify-content:space-between;min-height:48px;padding:0 16px}
+          .site-nav-top .menu-btn{display:inline-flex;align-items:center;justify-content:center;border:0;background:transparent;color:#123c7a;font-size:25px;padding:5px;cursor:pointer}
+          .site-nav-top .main-nav{display:none!important}
+          html.nav-open .site-nav-top .main-nav,body.nav-open .site-nav-top .main-nav{display:flex!important;position:absolute!important;top:100%!important;left:0!important;right:0!important;width:100%!important;max-width:100%!important;max-height:calc(100dvh - 48px)!important;overflow-y:auto!important;flex-direction:column!important;align-items:stretch!important;gap:0!important;padding:10px 18px!important;background:#faf7ec!important;z-index:11001!important;box-sizing:border-box!important}
+          .site-nav-top .main-nav>a{display:flex!important;width:100%!important;padding:10px 0!important;white-space:normal!important}
+          .site-nav-top .main-nav details{width:100%}
+          .site-nav-top .main-nav summary{padding:10px 0}
+        }
+      `;
+      document.head.appendChild(topStyle);
+    }
+  }
+
   const langUrls=lang==='fa'?{fa:'index.html',en:'en/index.html',ru:'ru/index.html'}:lang==='en'?{fa:'../index.html',en:'index.html',ru:'../ru/index.html'}:{fa:'../index.html',en:'../en/index.html',ru:'index.html'};
   if(header){
     header.querySelectorAll('.rls-site-banner').forEach(el=>el.remove());

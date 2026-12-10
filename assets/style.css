@@ -1491,3 +1491,16 @@ html,body{background:#f2e6d6!important}
 .site-header .header-language-switcher{background:#f2e6d6!important}
 html.nav-open .site-header .header-inner>.main-nav,body.nav-open .site-header .header-inner>.main-nav{background:#f2e6d6!important}
 @media(max-width:900px){.site-header .header-inner>.main-nav{background:#f2e6d6!important}}
+
+
+/* Homepage palette correction: page backgrounds white; homepage content boxes cream */
+body{background:#ffffff!important}
+.hero{background:#ffffff!important}
+.page-hero{background:#ffffff!important}
+.section,.section.alt{background:#ffffff!important}
+.notice{background:#ffffff!important}
+.hero .lead{background:#f2e6d6!important;border-color:#e8d8c4!important}
+.feature-grid article,.policy-card,.card-grid .card,.journal-card{background:#f2e6d6!important}
+.home .feature-grid article,.home .policy-card,.home .card{background:#f2e6d6!important}
+.academic-table{background:#f2e6d6!important}
+.academic-table th,.academic-table tr:nth-child(even) td{background:#f2e6d6!important}

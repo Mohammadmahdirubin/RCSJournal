@@ -427,3 +427,191 @@ body>footer .rls-footer-official-logo span{
 .site-header .rls-site-banner img{
   display:block!important;width:100%!important;max-width:100%!important;height:auto!important;max-height:none!important;min-height:0!important;margin:0!important;padding:0!important;object-fit:contain!important;object-position:center center!important;
 }
+
+
+/* ===== RLS shared header system adapted for the RCS masthead ===== */
+.site-header{
+  position:relative!important;
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:stretch!important;
+  width:100%!important;
+  max-width:none!important;
+  margin:0!important;
+  padding:0!important;
+  overflow:visible!important;
+  background:#fff!important;
+  border-bottom:1px solid var(--line)!important;
+  box-shadow:0 2px 12px rgba(20,36,58,.06)!important;
+  z-index:2000!important;
+}
+.site-header>.rls-site-banner{
+  order:0!important;
+  position:relative!important;
+  display:block!important;
+  width:100%!important;
+  max-width:none!important;
+  margin:0!important;
+  padding:0!important;
+  overflow:hidden!important;
+  line-height:0!important;
+  background:#fff!important;
+}
+.site-header>.rls-site-banner>a{
+  display:block!important;
+  width:100%!important;
+  margin:0!important;
+  padding:0!important;
+  line-height:0!important;
+}
+.site-header>.rls-site-banner img{
+  display:block!important;
+  width:100%!important;
+  max-width:none!important;
+  height:auto!important;
+  max-height:none!important;
+  margin:0!important;
+  object-fit:contain!important;
+  object-position:center!important;
+}
+.site-header>.header-inner{
+  order:1!important;
+  width:100%!important;
+  max-width:1440px!important;
+  min-height:58px!important;
+  margin:0 auto!important;
+  padding:0 clamp(16px,2.2vw,34px)!important;
+  box-sizing:border-box!important;
+  overflow:visible!important;
+}
+
+/* ===== RLS footer structure, recolored blue for RCS ===== */
+body>footer{
+  display:block!important;
+  width:100%!important;
+  margin:0!important;
+  padding:30px 0 26px!important;
+  color:#fff!important;
+  background:#123c7a!important;
+  border-top:3px solid #60a5fa!important;
+  clear:both!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.12)!important;
+}
+body>footer .rls-footer-inner,
+body>footer .rls-footer-inner *{
+  direction:ltr!important;
+  text-align:left!important;
+  box-sizing:border-box!important;
+}
+body>footer .rls-footer-inner{
+  display:block!important;
+  width:100%!important;
+  max-width:1240px!important;
+  margin:0 auto!important;
+  padding:28px 24px 24px!important;
+}
+body>footer .rls-footer-main{
+  display:grid!important;
+  grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr) minmax(100px,.65fr)!important;
+  gap:25px!important;
+  align-items:start!important;
+  padding-bottom:24px!important;
+  border-bottom:1px solid rgba(255,255,255,.28)!important;
+}
+body>footer .rls-footer-col{min-width:0!important;color:#fff!important}
+body>footer .rls-footer-col strong{
+  display:block!important;
+  margin:0 0 10px!important;
+  color:#fff!important;
+  font-size:17px!important;
+  line-height:1.6!important;
+}
+body>footer .rls-footer-col p{
+  margin:6px 0!important;
+  color:#eef5ff!important;
+  font-size:13px!important;
+  line-height:1.8!important;
+  overflow-wrap:anywhere!important;
+}
+body>footer a{
+  color:#fff!important;
+  text-decoration:underline!important;
+  text-underline-offset:3px!important;
+}
+body>footer a:hover{color:#bfdbfe!important}
+body>footer .rls-footer-cc{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:flex-start!important;
+  gap:8px!important;
+}
+body>footer .rls-footer-cc p{margin:0!important}
+body>footer .rls-cc-badge{display:inline-block!important;line-height:0!important}
+body>footer .rls-cc-badge img{display:block!important;width:88px!important;height:31px!important}
+body>footer .rls-footer-official-logos{
+  display:flex!important;
+  flex-direction:row!important;
+  flex-wrap:wrap!important;
+  justify-content:center!important;
+  align-items:flex-start!important;
+  gap:18px 22px!important;
+  margin-top:20px!important;
+  padding-top:18px!important;
+  border-top:1px solid rgba(255,255,255,.28)!important;
+}
+body>footer .rls-footer-official-logo{
+  display:flex!important;
+  flex:0 1 112px!important;
+  flex-direction:column!important;
+  align-items:center!important;
+  gap:8px!important;
+  min-width:0!important;
+  text-align:center!important;
+}
+body>footer .rls-footer-logo-box{
+  display:flex!important;
+  width:106px!important;
+  height:74px!important;
+  align-items:center!important;
+  justify-content:center!important;
+  padding:6px!important;
+  background:#fff!important;
+  border:1px solid rgba(255,255,255,.55)!important;
+  border-radius:8px!important;
+  box-shadow:0 4px 12px rgba(0,0,0,.12)!important;
+  text-decoration:none!important;
+}
+body>footer .rls-footer-logo-box img{
+  display:block!important;
+  width:auto!important;
+  height:auto!important;
+  max-width:94px!important;
+  max-height:62px!important;
+  object-fit:contain!important;
+}
+body>footer .rls-footer-official-logo span{
+  max-width:190px!important;
+  color:#f1f5ff!important;
+  font-size:11px!important;
+  font-weight:700!important;
+  line-height:1.5!important;
+  text-align:center!important;
+  overflow-wrap:anywhere!important;
+}
+body>footer .rls-footer-ij8 .rls-footer-logo-box{width:118px!important;height:74px!important;padding:4px!important}
+body>footer .rls-footer-ij8 .rls-footer-logo-box img{width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:contain!important}
+@media(max-width:900px){
+  body>footer .rls-footer-inner{padding:24px 22px 22px!important}
+  body>footer .rls-footer-main{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:20px!important}
+  body>footer .rls-footer-official-logos{gap:16px!important}
+}
+@media(max-width:560px){
+  body>footer{padding:22px 0 18px!important}
+  body>footer .rls-footer-inner{padding:20px 18px 18px!important}
+  body>footer .rls-footer-main{grid-template-columns:minmax(0,1fr)!important;gap:12px!important}
+  body>footer .rls-footer-cc{align-items:flex-start!important}
+  body>footer .rls-footer-official-logos{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:16px 12px!important}
+  body>footer .rls-footer-official-logo{max-width:150px!important;margin:0 auto!important}
+  body>footer .rls-footer-logo-box{width:92px!important;height:66px!important}
+  body>footer .rls-footer-logo-box img{max-width:82px!important;max-height:54px!important}
+}

@@ -20,8 +20,8 @@ button,input,textarea,select{font:inherit}
 .site-header{position:relative;z-index:1000;width:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 3px 14px rgba(20,36,58,.04);overflow:visible}
 .rls-site-banner{display:block;width:100%;max-width:100%;overflow:hidden;background:#fff;line-height:0}
 .rls-site-banner>a{display:block;width:100%;line-height:0}
-.rls-site-banner img{display:block;width:100%;height:auto;max-height:100px;object-fit:contain;object-position:center;background:#fff}
-.header-inner{position:relative;display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:60px;min-width:0;overflow:visible}
+.rls-site-banner img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;object-position:center;background:#fff}
+.header-inner{position:relative;display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:60px;min-width:0;overflow:visible;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:12px;min-width:0;text-decoration:none;color:var(--ink)}
 .brand-mark{display:flex;align-items:center;justify-content:center;flex:0 0 44px;width:44px;height:44px;border-radius:50%;background:var(--accent2);color:#fff;font-size:14px;font-weight:800}
 .brand strong{display:block;color:var(--accent2);font-size:13px;line-height:1.4}
@@ -30,7 +30,7 @@ button,input,textarea,select{font:inherit}
 .header-language-switcher{flex:0 0 auto;width:auto;max-width:100px;border:1px solid var(--line);border-radius:7px;background:#fff;color:var(--ink);font-size:12px;padding:7px 8px}
 
 /* Navigation: desktop horizontal; mobile dropdown panel */
-.main-nav{display:flex;align-items:center;justify-content:flex-end;gap:clamp(5px,.8vw,12px);flex:1 1 auto;min-width:0;font-size:clamp(10px,1vw,13px);font-weight:700}
+.main-nav{display:flex;align-items:center;justify-content:flex-end;gap:clamp(5px,.8vw,12px);flex:1 1 100%;min-width:0;font-size:clamp(10px,1vw,13px);font-weight:700;position:relative;z-index:1100}
 .main-nav>a,.nav-group>summary{display:flex;align-items:center;justify-content:center;position:relative;min-height:42px;padding:10px 2px;color:var(--ink);text-decoration:none;line-height:1.35;white-space:normal;cursor:pointer}
 .main-nav>a:hover,.main-nav>a.active,.nav-group>summary:hover{color:var(--accent)}
 .main-nav>a.active:after{content:"";position:absolute;bottom:4px;left:0;right:0;height:2px;border-radius:2px;background:var(--accent3)}
@@ -47,7 +47,7 @@ button,input,textarea,select{font:inherit}
 .nav-group:not([open])>.nav-submenu{display:none}
 .nav-submenu a{display:block;padding:9px 11px;border-radius:5px;color:var(--ink);font-size:12px;font-weight:650;text-decoration:none;white-space:normal}
 .nav-submenu a:hover,.nav-submenu a.active{background:#fff;color:var(--accent)}
-@media(min-width:901px){.menu-btn{display:none!important}.main-nav{display:flex!important;position:static!important;flex-direction:row!important;flex-wrap:nowrap!important;max-height:none!important;overflow:visible!important;padding:0!important;background:transparent!important;box-shadow:none!important}.nav-submenu{position:absolute!important}.header-inner{min-height:56px}}
+@media(min-width:901px){.menu-btn{display:none!important}.main-nav{display:flex!important;position:relative!important;flex-direction:row!important;flex-wrap:wrap!important;max-height:none!important;overflow:visible!important;padding:0!important;background:transparent!important;box-shadow:none!important}.nav-submenu{position:absolute!important;top:100%;z-index:1200!important}.header-inner{min-height:56px}.site-header{z-index:2000!important}}
 
 /* Hero and sections */
 .hero{padding:42px 0 38px;background:#fff;border-bottom:1px solid var(--line)}
@@ -174,7 +174,7 @@ footer .rls-footer-official-logo span{font-size:11px;font-weight:700;line-height
 @media(max-width:560px){
  body{font-size:14px}
  .container{padding-inline:18px}
- .rls-site-banner img{max-height:95px}
+ .rls-site-banner img{max-height:none}
  .header-inner{min-height:56px;gap:7px}
  .brand{gap:8px}
  .brand-mark{width:40px;height:40px;flex-basis:40px;font-size:13px}
@@ -207,7 +207,7 @@ footer .rls-footer-official-logo span{font-size:11px;font-weight:700;line-height
 }
 @media(orientation:landscape) and (max-width:900px){
  .header-inner{min-height:52px}
- .rls-site-banner img{height:78px;max-height:78px}
+ .rls-site-banner img{height:auto;max-height:none}
  html.nav-open .site-header .header-inner>.main-nav,body.nav-open .site-header .header-inner>.main-nav{max-height:calc(100dvh - 52px)}
 }
 /* White page canvas; warm cream highlights only key information boxes */
@@ -218,6 +218,6 @@ html.nav-open .main-nav,body.nav-open .main-nav{background-color:#fff}
 .notice,.language-notice,.policy-card,.journal-card,.article-byline,.citation-box,.side-card{background:#f5eadb!important;border-color:#e5d2b8!important}
 .notice{border-inline-start-color:#b98235!important}
 .policy-card,.journal-card,.side-card{box-shadow:0 5px 18px rgba(90,60,25,.08)}
-.site-header{display:block!important;visibility:visible!important}
+.site-header{display:block!important;visibility:visible!important;z-index:2000!important}
 .rls-site-banner{display:block!important;visibility:visible!important}
 body>footer{display:block!important;visibility:visible!important;min-height:180px;background:var(--accent2)!important;color:#fff!important}

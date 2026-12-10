@@ -251,21 +251,33 @@ const initRLS=()=>{
   const menu=document.querySelector('.menu-btn');
   if(menu && nav){
     menu.setAttribute('aria-expanded','false');
-    menu.setAttribute('aria-controls','rcs-mobile-navigation');
-    nav.id='rcs-mobile-navigation';
+    menu.setAttribute('aria-controls','rcs-main-navigation');
+    menu.setAttribute('aria-label',lang==='fa'?'باز کردن منو':lang==='en'?'Open menu':'Открыть меню');
+    nav.id='rcs-main-navigation';
     menu.onclick=function(e){
-      e.preventDefault();
-      e.stopPropagation();
+      e.preventDefault(); e.stopPropagation();
       const opening=!document.documentElement.classList.contains('nav-open');
       document.documentElement.classList.toggle('nav-open',opening);
       document.body.classList.toggle('nav-open',opening);
       menu.setAttribute('aria-expanded',opening?'true':'false');
+      menu.setAttribute('aria-label',opening?(lang==='fa'?'بستن منو':lang==='en'?'Close menu':'Закрыть меню'):(lang==='fa'?'باز کردن منو':lang==='en'?'Open menu':'Открыть меню'));
     };
+    document.addEventListener('click',e=>{if(document.documentElement.classList.contains('nav-open')&&!header.contains(e.target)){document.documentElement.classList.remove('nav-open');document.body.classList.remove('nav-open');menu.setAttribute('aria-expanded','false');}});
+    document.addEventListener('keydown',e=>{if(e.key==='Escape'){document.documentElement.classList.remove('nav-open');document.body.classList.remove('nav-open');menu.setAttribute('aria-expanded','false');}});
   }
 
     const dropdownFixStyle=document.createElement('style');
     dropdownFixStyle.textContent = `
 /* RCS dropdown visibility fix: keep submenu content visible on desktop and mobile. */
+@media(min-width:701px){
+  .site-header .menu-btn{display:inline-flex!important;align-items:center!important;justify-content:center!important;position:relative!important;z-index:10002!important;border:1px solid var(--line)!important;border-radius:8px!important;padding:7px 12px!important;background:#fff!important;font-size:24px!important;order:3!important}
+  .site-header .main-nav{display:none!important}
+  html.nav-open .site-header .main-nav,body.nav-open .site-header .main-nav{display:flex!important;position:absolute!important;top:100%!important;inset-inline-end:24px!important;inset-inline-start:auto!important;width:min(420px,calc(100vw - 48px))!important;max-height:calc(100vh - 110px)!important;overflow-y:auto!important;flex-direction:column!important;align-items:stretch!important;gap:0!important;padding:12px 18px!important;background:#faf7ec!important;border:1px solid var(--line)!important;border-top:3px solid var(--accent3)!important;box-shadow:0 12px 28px rgba(20,36,58,.15)!important;z-index:10001!important;box-sizing:border-box!important}
+  html.nav-open .site-header .main-nav>a,body.nav-open .site-header .main-nav>a{display:flex!important;width:100%!important;padding:10px 4px!important;white-space:normal!important;text-align:start!important}
+  html.nav-open .site-header .main-nav .nav-group,body.nav-open .site-header .main-nav .nav-group{width:100%!important}
+  html.nav-open .site-header .main-nav .nav-group>summary,body.nav-open .site-header .main-nav .nav-group>summary{display:flex!important;justify-content:space-between!important;padding:10px 4px!important}
+  html.nav-open .site-header .main-nav .nav-submenu,body.nav-open .site-header .main-nav .nav-submenu{position:static!important;width:100%!important;min-width:0!important;border:0!important;border-inline-start:3px solid var(--accent3)!important;box-shadow:none!important;margin:0 0 6px!important;padding:3px 12px!important}
+}
 .site-header .main-nav details.nav-group[open] > .nav-submenu{display:block!important;visibility:visible!important;opacity:1!important;height:auto!important;max-height:none!important;overflow:visible!important}
 .site-header .main-nav details.nav-group[open] > .nav-submenu a{display:block!important;visibility:visible!important;opacity:1!important;color:var(--ink)!important}
 @media(min-width:901px){.site-header,.site-header .header-inner,.site-header .main-nav{overflow:visible!important}.site-header .main-nav details.nav-group[open] > .nav-submenu{position:absolute!important;z-index:9999!important}}

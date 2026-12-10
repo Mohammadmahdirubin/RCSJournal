@@ -221,3 +221,16 @@ html.nav-open .main-nav,body.nav-open .main-nav{background-color:#fff}
 .site-header{display:block!important;visibility:visible!important;z-index:2000!important}
 .rls-site-banner{display:block!important;visibility:visible!important}
 body>footer{display:block!important;visibility:visible!important;min-height:180px;background:var(--accent2)!important;color:#fff!important}
+
+/* Emergency no-JS fallback: render the shared banner and footer even when script.js fails. */
+.site-header:not(:has(.rls-site-banner))::before{
+ content:"";display:block;width:100%;aspect-ratio:5.2/1;
+ background:#fff url("/Header1.jpg") center center/100% 100% no-repeat;
+}
+body>footer:empty::before{
+ content:"مطالعات روسیه و قفقاز (RCS)  •  نشریه علمی دو فصلنامه\\A شماره مجوز وزارت فرهنگ و ارشاد اسلامی: 98367  •  تاریخ مجوز: 1404/08/05\\A ISSN: در دست اقدام  •  Email: mm.rubin@ut.ac.ir  •  © 2026 RCS\\A مجوز CC BY 4.0";
+ display:block;white-space:pre-line;text-align:center;direction:rtl;
+ background:var(--accent2);color:#fff;padding:26px 18px;line-height:2.1;
+ border-top:3px solid var(--accent3);font-size:14px;
+}
+.site-header:not(:has(.rls-site-banner)){overflow:visible}

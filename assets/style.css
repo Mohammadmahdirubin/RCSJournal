@@ -210,22 +210,22 @@ footer .rls-footer-official-logo span{font-size:11px;font-weight:700;line-height
  .rls-site-banner img{height:auto;max-height:none}
  html.nav-open .site-header .header-inner>.main-nav,body.nav-open .site-header .header-inner>.main-nav{max-height:calc(100dvh - 52px)}
 }
-/* White page canvas; warm cream highlights only key information boxes */
+/* Unified white site surface: no beige/cream page or information-card backgrounds. */
 html,body,main,.hero,.page-hero,.section,.section.alt,.notice,.content,.rls-site-banner,.site-header,
 .hero .lead,.language-notice,.feature-grid article,.policy-card,.card,.journal-card,.academic-table,
 .academic-table th,.academic-table td,.nav-submenu,.header-language-switcher,
-html.nav-open .main-nav,body.nav-open .main-nav{background-color:#fff}
-.notice,.language-notice,.policy-card,.journal-card,.article-byline,.citation-box,.side-card{background:#f5eadb!important;border-color:#e5d2b8!important}
-.notice{border-inline-start-color:#b98235!important}
-.policy-card,.journal-card,.side-card{box-shadow:0 5px 18px rgba(90,60,25,.08)}
+html.nav-open .main-nav,body.nav-open .main-nav{background-color:#fff!important}
+.notice,.language-notice,.policy-card,.journal-card,.article-byline,.citation-box,.side-card{background:#fff!important;border-color:var(--line)!important}
+.notice{border-inline-start-color:var(--accent)!important}
+.policy-card,.journal-card,.side-card{box-shadow:var(--shadow)!important}
 .site-header{display:block!important;visibility:visible!important;z-index:2000!important}
 .rls-site-banner{display:block!important;visibility:visible!important}
 body>footer{display:block!important;visibility:visible!important;min-height:180px;background:var(--accent2)!important;color:#fff!important}
 
-/* Emergency no-JS fallback: render the shared banner and footer even when script.js fails. */
+/* No-script fallback keeps the shared banner visible if JS fails to initialize. */
 .site-header:not(:has(.rls-site-banner))::before{
  content:"";display:block;width:100%;aspect-ratio:5.2/1;
- background:#fff url("/Header1.jpg") center center/100% 100% no-repeat;
+ background:#fff url("/Header1.jpg") center center/contain no-repeat;
 }
 body>footer:empty::before{
  content:"مطالعات روسیه و قفقاز (RCS)  •  نشریه علمی دو فصلنامه\\A شماره مجوز وزارت فرهنگ و ارشاد اسلامی: 98367  •  تاریخ مجوز: 1404/08/05\\A ISSN: در دست اقدام  •  Email: mm.rubin@ut.ac.ir  •  © 2026 RCS\\A مجوز CC BY 4.0";
@@ -235,11 +235,10 @@ body>footer:empty::before{
 }
 .site-header:not(:has(.rls-site-banner)){overflow:visible}
 
-
 /* Restore wide journal banner, single-row desktop navigation and organized logo footer. */
 .rls-site-banner{width:100%;height:auto;min-height:0;max-height:none;overflow:hidden;background:#fff;line-height:0}
 .rls-site-banner>a{display:block;width:100%;height:auto;line-height:0}
-.rls-site-banner img{display:block;width:100%;height:auto;max-height:240px;min-height:0;object-fit:cover;object-position:center center}
+.rls-site-banner img{display:block;width:100%;height:auto;max-height:none;min-height:0;object-fit:contain;object-position:center center}
 @media(min-width:901px){
  .header-inner{flex-wrap:nowrap!important;min-height:58px!important}
  .main-nav{flex:1 1 auto!important;flex-wrap:nowrap!important;white-space:nowrap!important}
@@ -253,4 +252,4 @@ footer .rls-footer-logo-box{width:100px!important;height:72px!important;max-widt
 footer .rls-footer-logo-box img{max-width:90px!important;max-height:60px!important;object-fit:contain!important}
 footer .rls-footer-official-logo span{display:block!important;max-width:140px!important;white-space:normal!important;overflow-wrap:anywhere!important;text-align:center!important}
 @media(max-width:760px){footer .rls-footer-main{grid-template-columns:1fr 1fr!important}footer .rls-footer-official-logos{gap:14px!important}}
-@media(max-width:560px){footer .rls-footer-main{grid-template-columns:1fr!important}footer .rls-footer-official-logos{justify-content:space-around!important;gap:12px!important}footer .rls-footer-official-logo{flex-basis:100px!important;width:100px!important} .rls-site-banner img{max-height:150px!important;object-fit:cover!important}}
+@media(max-width:560px){footer .rls-footer-main{grid-template-columns:1fr!important}footer .rls-footer-official-logos{justify-content:space-around!important;gap:12px!important}footer .rls-footer-official-logo{flex-basis:100px!important;width:100px!important} .rls-site-banner img{max-height:none!important;object-fit:contain!important}}

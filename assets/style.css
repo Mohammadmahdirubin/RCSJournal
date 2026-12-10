@@ -1476,3 +1476,18 @@ html,body{background:#ffffff!important}
 .site-header .header-language-switcher{background:#ffffff!important}
 html.nav-open .site-header .header-inner>.main-nav,body.nav-open .site-header .header-inner>.main-nav{background:#ffffff!important}
 @media(max-width:900px){.site-header .header-inner>.main-nav{background:#ffffff!important}}
+
+
+/* Corrected palette order: cream areas white, white areas cream */
+html,body{background:#f2e6d6!important}
+.hero{background:#ffffff!important}
+.page-hero{background:#f2e6d6!important}
+.section.alt{background:#f2e6d6!important}
+.notice{background:#ffffff!important}
+.hero .lead{background:#f2e6d6!important;border-color:#e8d8c4!important}
+.rls-site-banner{background:#f2e6d6!important}
+.site-header{background:#f2e6d6!important}
+.site-header .nav-submenu{background:#f2e6d6!important}
+.site-header .header-language-switcher{background:#f2e6d6!important}
+html.nav-open .site-header .header-inner>.main-nav,body.nav-open .site-header .header-inner>.main-nav{background:#f2e6d6!important}
+@media(max-width:900px){.site-header .header-inner>.main-nav{background:#f2e6d6!important}}

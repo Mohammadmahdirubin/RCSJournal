@@ -1,3 +1,9 @@
+// Set the journal-specific browser tab icon across all site pages.
+(function(){
+  var icon=document.querySelector('link[rel~="icon"]');
+  if(!icon){icon=document.createElement('link');icon.rel='icon';icon.type='image/svg+xml';document.head.appendChild(icon);}
+  icon.href='/favicon.svg?v=rcs-cream';
+})();
 // Configure an RCS-specific GoatCounter endpoint before enabling live analytics.
 const RLS_GOATCOUNTER_ENDPOINT='';
 const RLS_GOATCOUNTER_SCRIPT='https://gc.zgo.at/count.js';

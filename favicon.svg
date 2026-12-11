@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <circle cx="32" cy="32" r="32" fill="#5b1723"/>
-  <text x="32" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#fff">RLS</text>
+  <rect x="2" y="2" width="60" height="60" rx="13" fill="#8b6a43"/>
+  <rect x="5" y="5" width="54" height="54" rx="10" fill="none" stroke="#d8c3a2" stroke-width="2"/>
+  <text x="32" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="bold" letter-spacing="-0.5" fill="#f7efe3">RCS</text>
 </svg>

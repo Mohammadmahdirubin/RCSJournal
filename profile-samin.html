@@ -15,10 +15,17 @@
 .profile-links a{display:inline-block;padding:8px 13px;background:var(--accent);color:#fff;border-radius:7px;text-decoration:none}
 .back-link{display:inline-block;margin:8px 0 18px}
 @media(max-width:700px){.profile-data{grid-template-columns:1fr}.person-profile{padding:16px}}
-</style></head><body>
+</style>
+<style id="uniform-personal-profile-photos">
+.person-profile{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:0!important}
+.person-profile>.profile-portrait-unified{display:block!important;width:190px!important;height:230px!important;max-width:100%;margin:0 auto 24px!important;padding:5px!important;box-sizing:border-box!important;overflow:hidden!important;border:2px solid #c9ad84!important;border-radius:10px!important;background:#f7efe3!important;box-shadow:0 5px 16px rgba(90,64,40,.12)!important}
+.person-profile>.profile-portrait-unified img{display:block!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:center top!important;border:0!important;border-radius:5px!important;background:#fff!important}
+@media(max-width:700px){.person-profile>.profile-portrait-unified{width:160px!important;height:195px!important;margin-bottom:18px!important}}
+</style>
+</head><body>
 <header class="site-header"><div class="rls-site-banner"><a href="index.html"><img src="Banner.png" alt="مطالعات روسیه و قفقاز"></a></div><div class="container header-inner"><button class="menu-btn" aria-label="منو">☰</button><nav class="main-nav"></nav></div></header>
 <main><section class="page-hero"><div class="container"><div class="eyebrow">صفحه شخصی</div><h1>ثمین بابازاده</h1></div></section>
-<section class="section"><div class="container content"><a class="back-link" href="editorial-board.html">بازگشت به هیئت تحریریه</a><article class="person-profile" id="samin">
+<section class="section"><div class="container content"><a class="back-link" href="editorial-board.html">بازگشت به هیئت تحریریه</a><article class="person-profile" id="samin"><div class="profile-portrait-unified"><img src="ثمین بابازاده.jpg" alt="ثمین بابازاده" loading="lazy"></div>
 <h2>ثمین بابازاده</h2>
 <p><strong>سمت در نشریه مطالعات روسیه و قفقاز:</strong> عضو هیئت تحریریه</p>
 <p>روزنامه‌نگار و پژوهشگر</p>

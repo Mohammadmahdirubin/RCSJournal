@@ -225,9 +225,15 @@ const initRLS=()=>{
   if(pageNames[file])document.title=`${pageNames[file]} | ${title}`;
 
   document.querySelectorAll('.dark-section').forEach(el=>el.remove());
-  document.querySelectorAll('body>footer').forEach((item,index)=>{if(index>0)item.remove();});
-  let footer=document.querySelector('body>footer');
-  if(!footer){ footer=document.createElement('footer'); document.body.appendChild(footer); }
+
+  // Use one centralized footer on every page and language.
+  // Remove all hard-coded/legacy footers (including nested or duplicate ones)
+  // before creating the single RCS footer below.
+  document.querySelectorAll('footer').forEach(el=>el.remove());
+  const footer=document.createElement('footer');
+  footer.id='rcs-site-footer';
+  document.body.appendChild(footer);
+
   const ministryLabel=lang==='fa'?'وزارت فرهنگ و ارشاد اسلامی':lang==='en'?'Ministry of Culture and Islamic Guidance':'Министерство культуры и исламской ориентации';
   const mediaLabel=lang==='fa'?'سامانه جامع رسانه‌های کشور':lang==='en'?'National Comprehensive Media System':'Национальная комплексная медиасистема';
   const footerJournalName=lang==='ru'?'Исследования России и Кавказа (RCS)':lang==='en'?'Russian and Caucasus Studies (RCS)':'مطالعات روسیه و قفقاز (RCS)';

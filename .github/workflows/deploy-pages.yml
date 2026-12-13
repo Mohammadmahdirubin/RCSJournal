@@ -12,21 +12,16 @@ permissions:
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  build:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
-        with:
-          enablement: true
       - name: Apply shared header and footer assets to every page
         run: |
           python3 - <<'PY'
@@ -61,22 +56,26 @@ jobs:
               if re.search(r'<footer\b[^>]*>\s*</footer>', text, flags=re.I|re.S):
                   text = re.sub(r'<footer\b[^>]*>\s*</footer>', footer_fallback, text, count=1, flags=re.I|re.S)
               elif not re.search(r'<footer\b', text, flags=re.I):
-                  if re.search(r'</body>', text, flags=re.I):
-                      text = re.sub(r'</body>', footer_fallback + '</body>', text, count=1, flags=re.I)
-                  else:
-                      text += footer_fallback
+                  text = re.sub(r'</body>', footer_fallback + '</body>', text, count=1, flags=re.I)
               page.write_text(text, encoding='utf-8')
-          print(f'Updated shared CSS/JS cache references on {len(pages)} HTML pages.')
+          print(f'Prepared {len(pages)} HTML pages for deployment.')
           if missing_header:
               print('Inserted shared header containers on:', ', '.join(missing_header))
           PY
-      - name: Upload website files
-        uses: actions/upload-pages-artifact@v4
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v5
         with:
-          name: rcs-site-build
           path: .
-      - name: Deploy site to GitHub Pages
+
+  deploy:
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v5.0.1
+        uses: actions/deploy-pages@v5
         with:
-          artifact_name: rcs-site-build
+          timeout: 600000

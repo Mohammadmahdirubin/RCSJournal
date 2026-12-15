@@ -362,7 +362,19 @@ html[lang="fa"] .board-profile{box-sizing:border-box;max-width:100%;margin-inlin
 .board-card-photo img.mohseni-full-photo{display:block!important;object-fit:contain!important;object-position:center top!important;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;margin:0!important;padding:0!important;transform:none!important;background:#f7efe3!important}
 @media(max-width:360px){.board-card:has(img.mohseni-full-photo){grid-template-columns:88px minmax(0,1fr)!important}.board-card:has(img.mohseni-full-photo) .board-card-photo{width:88px!important;height:116px!important;max-width:88px!important;min-height:116px!important}}
 
+</style>
 <style id="bijan-full-photo">.board-card-photo.bijan-photo{height:auto!important;min-height:0!important;aspect-ratio:auto!important;background:#fff!important;overflow:visible!important}.board-card-photo.bijan-photo img{width:100%!important;height:auto!important;max-height:none!important;object-fit:contain!important;object-position:center!important;display:block!important}</style>
+
+<style id="editorial-board-image-loading-and-fit-fix">
+/* Keep board markup valid and render every portrait fully without crop or zoom overflow */
+.board-grid,.board-card,.board-card-info{min-width:0!important;box-sizing:border-box!important}
+.board-card-photo{position:relative!important;width:105px!important;height:135px!important;max-width:100%!important;overflow:hidden!important;background:#f7efe3!important;display:flex!important;align-items:center!important;justify-content:center!important;box-sizing:border-box!important}
+.board-card-photo img{display:block!important;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;object-fit:contain!important;object-position:center center!important;background:#f7efe3!important;transform:none!important;transition:none!important}
+.board-card-photo:hover,.board-card-photo:active{transform:none!important;z-index:1!important}
+.board-card-photo:hover img,.board-card-photo:active img{transform:none!important;object-fit:contain!important}
+@media(max-width:700px){.board-grid{grid-template-columns:1fr!important;width:100%!important}.board-card{grid-template-columns:100px minmax(0,1fr)!important;gap:12px!important}.board-card-photo{width:100px!important;height:125px!important;max-width:100px!important}.board-card-info{min-width:0!important}.board-card-meta{overflow-wrap:anywhere!important}}
+</style>
+
 </head>
 
 <body>

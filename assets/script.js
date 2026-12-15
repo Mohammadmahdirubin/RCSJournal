@@ -320,54 +320,40 @@ const initRLS=()=>{
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',initRLS);
 else initRLS();
 
-/* Personal editorial-board profiles: full uncropped portraits with 1.5x zoom. */
+/* Editorial-board profile portraits: uncropped, desktop hover zoom and mobile tap toggle. */
 (function initProfilePhotoZoom(){
   function setup(){
-    if(!document.querySelector('.person-profile')) return;
-    if(!document.getElementById('rcs-profile-photo-zoom-style')){
-      var style=document.createElement('style');
-      style.id='rcs-profile-photo-zoom-style';
-      style.textContent=`
-        .person-profile{overflow:visible!important}
-        .person-profile>div:has(>img),.person-profile>.profile-portrait-unified{
-          width:100%!important;max-width:none!important;height:auto!important;
-          overflow:visible!important;margin:0 auto 24px!important;text-align:center!important;
-        }
-        .person-profile img{
-          display:block!important;width:100%!important;max-width:100%!important;
-          height:auto!important;max-height:none!important;object-fit:contain!important;
-          object-position:center!important;transform:scale(1)!important;
-          transform-origin:center center!important;transition:transform .22s ease!important;
-          cursor:zoom-in!important;position:relative!important;z-index:1!important;
-        }
-        @media(hover:hover) and (pointer:fine){
-          .person-profile img:hover{transform:scale(1.5)!important;z-index:20!important;cursor:zoom-out!important}
-        }
-        .person-profile img.is-zoomed{transform:scale(1.5)!important;z-index:20!important;cursor:zoom-out!important}
-        .person-profile img{touch-action:manipulation}
-        @media(max-width:700px){
-          .person-profile>div:has(>img),.person-profile>.profile-portrait-unified{width:100%!important}
-          .person-profile img{transform:scale(1)!important}
-          .person-profile img.is-zoomed{transform:scale(1.5)!important}
-        }
-      `;
-      document.head.appendChild(style);
-    }
     document.querySelectorAll('.person-profile img').forEach(function(img){
       if(img.dataset.profileZoomReady) return;
       img.dataset.profileZoomReady='1';
+      ['width','100%'],['height','auto'];
+      img.style.setProperty('width','100%','important');
+      img.style.setProperty('height','auto','important');
+      img.style.setProperty('max-width','100%','important');
+      img.style.setProperty('max-height','none','important');
+      img.style.setProperty('object-fit','contain','important');
+      img.style.setProperty('display','block','important');
+      img.style.setProperty('transform-origin','center center','important');
+      img.style.setProperty('transition','transform .2s ease','important');
+      img.style.setProperty('position','relative','important');
+      img.style.setProperty('z-index','1','important');
+      img.style.setProperty('cursor','zoom-in','important');
+      function zoom(on){
+        img.style.setProperty('transform',on?'scale(1.5)':'scale(1)','important');
+        img.style.setProperty('z-index',on?'30':'1','important');
+        img.style.setProperty('cursor',on?'zoom-out':'zoom-in','important');
+      }
+      img.addEventListener('mouseenter',function(){if(window.matchMedia('(hover:hover) and (pointer:fine)').matches)zoom(true);});
+      img.addEventListener('mouseleave',function(){if(!img.classList.contains('is-zoomed'))zoom(false);});
       img.addEventListener('click',function(){
         if(window.matchMedia('(hover: none), (pointer: coarse)').matches){
-          img.classList.toggle('is-zoomed');
+          var on=img.classList.toggle('is-zoomed');zoom(on);
         }
       });
-      img.addEventListener('keydown',function(e){
-        if(e.key==='Enter'||e.key===' '){e.preventDefault();img.classList.toggle('is-zoomed');}
-      });
-      img.tabIndex=0;
-      img.setAttribute('aria-label',(img.alt||'Profile photo')+' — tap to zoom');
+    });
+    document.querySelectorAll('.person-profile, .person-profile>div:has(>img)').forEach(function(el){
+      el.style.setProperty('overflow','visible','important');
     });
   }
-  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',setup);
-  else setup();
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',setup);else setup();
 })();

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Russian and Caucasus Studies</title>
-  <id>https://mohammadmahdirubin.github.io/RCSJournal/</id>
-  <link href="https://mohammadmahdirubin.github.io/RCSJournal/feed.xml" rel="self"/>
-  <link href="https://mohammadmahdirubin.github.io/RCSJournal/"/>
+  <id>https://rcsjournal.ir/</id>
+  <link href="https://rcsjournal.ir/feed.xml" rel="self"/>
+  <link href="https://rcsjournal.ir/"/>
   <updated>2026-10-22T00:00:00Z</updated>
 </feed>

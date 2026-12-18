@@ -1,7 +1,7 @@
 export default {
   async fetch(request, env) {
     const origin = request.headers.get("Origin") || "";
-    const allowed = env.RLS_ALLOWED_ORIGIN || "https://rlsj.ir";
+    const allowed = env.RLS_ALLOWED_ORIGIN || "https://rcsjournal.ir";
 
     if (request.method === "OPTIONS") {
       return new Response("", {

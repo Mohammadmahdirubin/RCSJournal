@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mohammadmahdirubin.github.io/RCSJournal/sitemap.xml
+Sitemap: https://rcsjournal.ir/sitemap.xml

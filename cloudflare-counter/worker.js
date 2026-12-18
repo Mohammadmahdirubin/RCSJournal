@@ -1,6 +1,6 @@
 const ALLOWED_ORIGINS = new Set([
-  "https://rlsj.ir",
-  "https://www.rlsj.ir"
+  "https://rcsjournal.ir",
+  "https://www.rcsjournal.ir"
 ]);
 
 const ALLOWED_ARTICLES = new Set([
@@ -11,7 +11,7 @@ const ALLOWED_ARTICLES = new Set([
 ]);
 
 function corsHeaders(origin) {
-  const allowedOrigin = ALLOWED_ORIGINS.has(origin) ? origin : "https://rlsj.ir";
+  const allowedOrigin = ALLOWED_ORIGINS.has(origin) ? origin : "https://rcsjournal.ir";
   return {
     "Access-Control-Allow-Origin": allowedOrigin,
     "Access-Control-Allow-Methods": "GET, POST, OPTIONS",

@@ -357,3 +357,50 @@ else initRLS();
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',setup);else setup();
 })();
+
+
+/* Rebuild every FA / EN / RU editorial profile into one responsive photo-and-details layout. */
+(function initUnifiedEditorialProfiles(){
+  function build(){
+    document.querySelectorAll('article.person-profile').forEach(function(article){
+      if(article.dataset.unifiedProfile==='1') return;
+      var pageHero=document.querySelector('main .page-hero .container');
+      if(!pageHero) return;
+      var portrait=article.querySelector('.profile-portrait-unified');
+      if(!portrait){
+        var externalPortrait=document.querySelector('main .section .container .profile-portrait-unified');
+        if(externalPortrait) portrait=externalPortrait;
+      }
+      if(!portrait) return;
+
+      var heading=document.createElement('div');
+      heading.className='profile-heading';
+      var eyebrow=pageHero.querySelector('.eyebrow');
+      var title=pageHero.querySelector('h1');
+      var subtitle=pageHero.querySelector('p');
+      [eyebrow,title,subtitle].forEach(function(node){if(node) heading.appendChild(node);});
+
+      var layout=document.createElement('div');
+      layout.className='profile-layout';
+      var photoColumn=document.createElement('div');
+      photoColumn.className='profile-portrait-column';
+      var mainColumn=document.createElement('div');
+      mainColumn.className='profile-main';
+      photoColumn.appendChild(portrait);
+      mainColumn.appendChild(heading);
+
+      Array.from(article.childNodes).forEach(function(node){
+        if(node===portrait) return;
+        if(node.nodeType===1 && node.classList && node.classList.contains('profile-layout')) return;
+        mainColumn.appendChild(node);
+      });
+      layout.appendChild(photoColumn);
+      layout.appendChild(mainColumn);
+      article.appendChild(layout);
+      article.dataset.unifiedProfile='1';
+      article.style.setProperty('overflow','visible','important');
+    });
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',build);
+  else build();
+})();

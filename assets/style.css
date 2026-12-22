@@ -1620,3 +1620,10 @@ footer .rls-footer-official-logo span{display:block!important;max-width:82px!imp
   backdrop-filter:none!important;
   -webkit-backdrop-filter:none!important;
 }
+
+
+/* Uniform 50% hover zoom for portraits on every personal profile page */
+.profile-portrait-unified{overflow:hidden!important}
+.profile-portrait-unified img{transition:transform .35s ease!important;transform:scale(1)!important;transform-origin:center center!important}
+.profile-portrait-unified:hover img{transform:scale(1.5)!important}
+@media(prefers-reduced-motion:reduce){.profile-portrait-unified img{transition:none!important}}

@@ -1627,3 +1627,110 @@ footer .rls-footer-official-logo span{display:block!important;max-width:82px!imp
 .profile-portrait-unified img{transition:transform .35s ease!important;transform:scale(1)!important;transform-origin:center center!important}
 .profile-portrait-unified:hover img{transform:scale(1.5)!important}
 @media(prefers-reduced-motion:reduce){.profile-portrait-unified img{transition:none!important}}
+
+
+/* ===== Unified responsive editorial-board profile layout ===== */
+.person-profile{
+  max-width:1120px!important;
+  margin:22px auto!important;
+  padding:clamp(16px,2.4vw,30px)!important;
+  overflow:visible!important;
+}
+.person-profile .profile-layout{
+  display:grid!important;
+  grid-template-columns:minmax(190px,250px) minmax(0,1fr)!important;
+  gap:clamp(20px,3vw,38px)!important;
+  align-items:start!important;
+  direction:inherit!important;
+  overflow:visible!important;
+}
+.person-profile .profile-portrait-column{
+  min-width:0!important;
+  overflow:visible!important;
+  position:relative!important;
+  z-index:2!important;
+}
+.person-profile .profile-portrait-unified{
+  display:block!important;
+  width:100%!important;
+  max-width:250px!important;
+  height:auto!important;
+  margin:0 auto!important;
+  padding:6px!important;
+  box-sizing:border-box!important;
+  overflow:visible!important;
+  border:2px solid #c9ad84!important;
+  border-radius:12px!important;
+  background:#f7efe3!important;
+  box-shadow:0 6px 18px rgba(90,64,40,.13)!important;
+  position:relative!important;
+}
+.person-profile .profile-portrait-unified img{
+  display:block!important;
+  width:100%!important;
+  height:auto!important;
+  max-height:330px!important;
+  object-fit:contain!important;
+  object-position:center top!important;
+  border-radius:6px!important;
+  position:relative!important;
+  z-index:3!important;
+  transform:scale(1)!important;
+  transform-origin:center center!important;
+  transition:transform .3s ease!important;
+  cursor:zoom-in!important;
+}
+@media(hover:hover) and (pointer:fine){
+  .person-profile .profile-portrait-unified:hover img{
+    transform:scale(1.5)!important;
+    z-index:20!important;
+  }
+}
+.person-profile .profile-main{min-width:0!important;overflow:visible!important;}
+.person-profile .profile-heading{margin:0 0 22px!important;padding:0 0 17px!important;border-bottom:1px solid var(--line)!important;}
+.person-profile .profile-heading .eyebrow{margin:0 0 7px!important;}
+.person-profile .profile-heading h1{
+  color:var(--accent2)!important;
+  font-size:clamp(23px,3vw,34px)!important;
+  line-height:1.45!important;
+  margin:0 0 6px!important;
+  white-space:normal!important;
+  overflow-wrap:anywhere!important;
+}
+.person-profile .profile-heading p{
+  margin:0!important;
+  color:var(--muted)!important;
+  font-size:15px!important;
+  line-height:1.75!important;
+}
+.person-profile .profile-main h2:first-of-type{margin-top:0!important;}
+.person-profile .profile-data{grid-template-columns:repeat(2,minmax(0,1fr))!important;}
+.person-profile .profile-main,
+.person-profile .profile-main *{min-width:0;}
+@media(max-width:700px){
+  .person-profile .profile-layout{
+    grid-template-columns:112px minmax(0,1fr)!important;
+    gap:14px!important;
+    align-items:start!important;
+  }
+  .person-profile .profile-portrait-unified{
+    width:100%!important;
+    max-width:112px!important;
+    padding:4px!important;
+    margin:0!important;
+  }
+  .person-profile .profile-portrait-unified img{max-height:190px!important;}
+  .person-profile .profile-heading{margin-bottom:14px!important;padding-bottom:12px!important;}
+  .person-profile .profile-heading h1{font-size:clamp(17px,5vw,23px)!important;line-height:1.45!important;}
+  .person-profile .profile-heading p{font-size:12px!important;line-height:1.65!important;}
+  .person-profile .profile-heading .eyebrow{font-size:10px!important;line-height:1.5!important;}
+  .person-profile .profile-data{grid-template-columns:1fr!important;}
+}
+@media(max-width:380px){
+  .person-profile .profile-layout{grid-template-columns:92px minmax(0,1fr)!important;gap:10px!important;}
+  .person-profile .profile-portrait-unified{max-width:92px!important;}
+  .person-profile .profile-heading h1{font-size:16px!important;}
+}
+@media(prefers-reduced-motion:reduce){
+  .person-profile .profile-portrait-unified img{transition:none!important;}
+}

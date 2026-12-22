@@ -399,6 +399,8 @@ else initRLS();
       article.appendChild(layout);
       article.dataset.unifiedProfile='1';
       article.style.setProperty('overflow','visible','important');
+      var heroSection=pageHero.closest('.page-hero');
+      if(heroSection) heroSection.style.setProperty('display','none','important');
     });
   }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',build);

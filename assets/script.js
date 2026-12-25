@@ -331,6 +331,34 @@ else initRLS();
       img.setAttribute('decoding','sync');
       if('fetchPriority' in img) img.fetchPriority='high';
       img.setAttribute('fetchpriority','high');
+
+      /* Do not reveal a portrait until the browser has decoded the complete image. */
+      if(!img.dataset.profileDecodeGuard){
+        img.dataset.profileDecodeGuard='1';
+        img.style.setProperty('opacity','0','important');
+        img.style.setProperty('transition','opacity .12s ease','important');
+        var revealDecodedPortrait=function(){
+          img.classList.add('profile-image-decoded');
+          img.style.setProperty('opacity','1','important');
+          var frame=img.closest('.profile-portrait-unified');
+          if(frame){
+            frame.style.setProperty('height','auto','important');
+            frame.style.setProperty('min-height','0','important');
+          }
+        };
+        var decodePortrait=function(){
+          if(typeof img.decode==='function'){
+            img.decode().then(revealDecodedPortrait).catch(function(){
+              if(img.complete && img.naturalWidth>0) revealDecodedPortrait();
+            });
+          }else if(img.complete && img.naturalWidth>0) revealDecodedPortrait();
+        };
+        if(img.complete) decodePortrait();
+        else {
+          img.addEventListener('load',decodePortrait,{once:true});
+          img.addEventListener('error',function(){img.style.setProperty('opacity','1','important');},{once:true});
+        }
+      }
       if(img.dataset.profileZoomReady) return;
       img.dataset.profileZoomReady='1';
       ['width','100%'],['height','auto'];

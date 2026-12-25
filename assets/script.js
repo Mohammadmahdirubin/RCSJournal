@@ -394,13 +394,22 @@ else initRLS();
       layout.className='profile-layout';
       var photoColumn=document.createElement('div');
       photoColumn.className='profile-portrait-column';
-      var mainColumn=document.createElement('div');
-      mainColumn.className='profile-main';
+
+      /* Reuse the page's existing content wrapper as the layout's main column.
+         This preserves profile-data cards and page-specific content styling. */
+      var mainColumn=article.querySelector(':scope > .profile-content');
+      if(!mainColumn){
+        mainColumn=document.createElement('div');
+        mainColumn.className='profile-main';
+      }else{
+        mainColumn.classList.add('profile-main');
+      }
+
       photoColumn.appendChild(portrait);
-      mainColumn.appendChild(heading);
+      mainColumn.insertBefore(heading,mainColumn.firstChild);
 
       Array.from(article.childNodes).forEach(function(node){
-        if(node===portrait) return;
+        if(node===portrait || node===mainColumn) return;
         if(node.nodeType===1 && node.classList && node.classList.contains('profile-layout')) return;
         mainColumn.appendChild(node);
       });

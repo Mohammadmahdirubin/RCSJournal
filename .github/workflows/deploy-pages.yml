@@ -26,9 +26,10 @@ jobs:
         run: |
           python3 - <<'PY'
           from pathlib import Path
-          import re
+          import re, os
           root = Path('.')
-          version = 'rcs-compact-blue-footer-20261211'
+          # Use the commit SHA as the asset cache key so browsers never reuse stale shared CSS/JS after deployment.
+          version = 'rcs-' + os.environ.get('GITHUB_SHA', 'local')[:12]
           pages = list(root.rglob('*.html'))
           missing_header = []
           for page in pages:

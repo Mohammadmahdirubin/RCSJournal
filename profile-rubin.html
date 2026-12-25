@@ -8,19 +8,129 @@
 
 
 <style>
-.person-profile{display:grid!important;grid-template-columns:190px minmax(0,1fr)!important;gap:24px!important;align-items:start!important;max-width:980px!important;margin:28px auto!important;padding:26px!important;background:#fff!important;border:1px solid #d5e1ed!important;border-radius:12px!important;box-shadow:0 5px 16px #1e465012!important;line-height:1.9!important;overflow:visible!important}
-.person-profile>.profile-portrait-unified{grid-column:1!important;grid-row:1!important;position:relative!important;z-index:1!important;display:block!important;width:190px!important;height:230px!important;max-width:100%!important;margin:0!important;padding:5px!important;box-sizing:border-box!important;overflow:visible!important;border:2px solid #c9ad84!important;border-radius:10px!important;background:#f7efe3!important;transition:transform .25s ease,box-shadow .25s ease!important;transform-origin:center top!important}
-.person-profile>.profile-portrait-unified:hover,.person-profile>.profile-portrait-unified:focus-within{transform:scale(1.5)!important;z-index:5!important;box-shadow:0 10px 28px #0003!important}
-.person-profile>.profile-portrait-unified img{display:block!important;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;object-fit:contain!important;object-position:center!important;border:0!important;border-radius:5px!important;background:transparent!important;padding:0!important}
-.person-profile>.profile-content{grid-column:2!important;grid-row:1!important;min-width:0!important}
-.person-profile h1,.person-profile h2,.person-profile h3{color:var(--accent2)}
-.person-profile .profile-data{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}
-.person-profile .profile-data section{padding:13px!important;border:1px solid #d5e1ed!important;border-radius:8px!important;background:#f3f7fc!important;overflow-wrap:anywhere!important}
-.person-profile .profile-data strong{display:block!important;color:var(--accent2)!important;margin-bottom:4px!important}
-.person-profile .profile-links{display:flex!important;flex-wrap:wrap!important;gap:10px!important;margin-top:18px!important}
-.person-profile .profile-links a{display:inline-block!important;padding:8px 13px!important;background:var(--accent)!important;color:#fff!important;border-radius:7px!important;text-decoration:none!important}
+
+/* Desktop: stable two-column flex layout; portrait stays on the right, information fills remaining width. */
+.person-profile{
+  display:flex!important;
+  flex-direction:row!important;
+  direction:rtl!important;
+  align-items:flex-start!important;
+  gap:24px!important;
+  width:100%!important;
+  max-width:980px!important;
+  margin:28px auto!important;
+  padding:26px!important;
+  box-sizing:border-box!important;
+  background:#fff!important;
+  border:1px solid #d5e1ed!important;
+  border-radius:12px!important;
+  box-shadow:0 5px 16px #1e465012!important;
+  line-height:1.9!important;
+  overflow:visible!important;
+}
+.person-profile>.profile-portrait-unified{
+  display:block!important;
+  flex:0 0 190px!important;
+  width:190px!important;
+  max-width:190px!important;
+  height:auto!important;
+  margin:0!important;
+  padding:5px!important;
+  box-sizing:border-box!important;
+  border:2px solid #c9ad84!important;
+  border-radius:10px!important;
+  background:#f7efe3!important;
+  overflow:visible!important;
+}
+.person-profile>.profile-portrait-unified img{
+  display:block!important;
+  width:100%!important;
+  height:auto!important;
+  max-width:100%!important;
+  max-height:none!important;
+  object-fit:contain!important;
+  object-position:center top!important;
+  border:0!important;
+  border-radius:5px!important;
+  background:transparent!important;
+  padding:0!important;
+}
+.person-profile>.profile-content{
+  display:block!important;
+  flex:1 1 0%!important;
+  width:auto!important;
+  min-width:0!important;
+  max-width:none!important;
+  direction:rtl!important;
+  text-align:right!important;
+  box-sizing:border-box!important;
+}
+.person-profile>.profile-content p,
+.person-profile>.profile-content h2,
+.person-profile>.profile-content h3,
+.person-profile>.profile-content ul{
+  max-width:100%!important;
+  width:auto!important;
+  overflow-wrap:anywhere!important;
+  word-break:normal!important;
+}
+.person-profile .profile-data{
+  display:grid!important;
+  width:100%!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  gap:12px!important;
+}
+.person-profile .profile-data section{
+  min-width:0!important;
+  padding:13px!important;
+  border:1px solid #d5e1ed!important;
+  border-radius:8px!important;
+  background:#f3f7fc!important;
+  overflow-wrap:anywhere!important;
+  box-sizing:border-box!important;
+}
+.person-profile .profile-data strong{
+  display:block!important;
+  color:var(--accent2)!important;
+  margin-bottom:4px!important;
+}
+.person-profile .profile-links{
+  display:flex!important;
+  flex-wrap:wrap!important;
+  gap:10px!important;
+  margin-top:18px!important;
+}
+.person-profile .profile-links a{
+  display:inline-block!important;
+  padding:8px 13px!important;
+  background:var(--accent)!important;
+  color:#fff!important;
+  border-radius:7px!important;
+  text-decoration:none!important;
+}
 .back-link{display:inline-block;margin:8px 0 18px}
-@media(max-width:700px){.person-profile{grid-template-columns:1fr!important;padding:16px!important;gap:18px!important}.person-profile>.profile-portrait-unified{grid-column:1!important;grid-row:auto!important;margin:0 auto!important}.person-profile>.profile-content{grid-column:1!important;grid-row:auto!important}.person-profile .profile-data{grid-template-columns:1fr!important}}
+@media(max-width:700px){
+  .person-profile{
+    display:flex!important;
+    flex-direction:column!important;
+    align-items:stretch!important;
+    gap:18px!important;
+    padding:16px!important;
+  }
+  .person-profile>.profile-portrait-unified{
+    flex:0 0 auto!important;
+    width:190px!important;
+    max-width:100%!important;
+    margin:0 auto!important;
+  }
+  .person-profile>.profile-content{
+    flex:1 1 auto!important;
+    width:100%!important;
+    max-width:100%!important;
+  }
+  .person-profile .profile-data{grid-template-columns:1fr!important}
+}
+
 </style>
 </head><body>
 <header class="site-header"><div class="rls-site-banner"><a href="index.html"><img src="Banner.png" alt="مطالعات روسیه و قفقاز"></a></div><div class="container header-inner"><button class="menu-btn" aria-label="منو">☰</button><nav class="main-nav"></nav></div></header>

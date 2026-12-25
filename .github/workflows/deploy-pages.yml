@@ -69,15 +69,23 @@ jobs:
           python3 - <<'PY'
           from PIL import Image
           from pathlib import Path
+          import base64, re
           source = Path('Zeinab_moazenzadeh.png')
           target = Path('Zeinab_moazenzadeh.jpg')
           if not source.exists():
               raise SystemExit('Source portrait PNG is missing.')
           with Image.open(source) as image:
-              image.convert('RGB').save(target, 'JPEG', quality=88, optimize=True, progressive=False)
+              image.convert('RGB').save(target, 'JPEG', quality=82, optimize=True, progressive=False)
           with Image.open(target) as check:
               check.verify()
-          print(f'Created {target} ({target.stat().st_size} bytes)')
+          page = Path('profile-zeinab-moazzenzade.html')
+          html = page.read_text(encoding='utf-8')
+          jpeg_data = base64.b64encode(target.read_bytes()).decode('ascii')
+          html, count = re.subn(r'src="data:image/png;base64,[^"]+"', 'src="data:image/jpeg;base64,' + jpeg_data + '"', html, count=1)
+          if count != 1:
+              raise SystemExit('Expected one embedded PNG portrait in the Zeinab profile; deployment stopped.')
+          page.write_text(html, encoding='utf-8')
+          print(f'Created optimized JPEG: {target.stat().st_size} bytes; replaced embedded portrait in {page}.')
           PY
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5

@@ -417,7 +417,19 @@ else initRLS();
       layout.appendChild(mainColumn);
       article.appendChild(layout);
       article.dataset.unifiedProfile='1';
+      /* The original page-level flex rule must not constrain the rebuilt grid.
+         Make the article a full-width block and let the nested grid own the columns. */
+      article.style.setProperty('display','block','important');
+      article.style.setProperty('width','100%','important');
+      article.style.setProperty('max-width','1120px','important');
       article.style.setProperty('overflow','visible','important');
+      layout.style.setProperty('display','grid','important');
+      layout.style.setProperty('width','100%','important');
+      layout.style.setProperty('grid-template-columns','minmax(0,250px) minmax(0,1fr)','important');
+      layout.style.setProperty('box-sizing','border-box','important');
+      mainColumn.style.setProperty('width','auto','important');
+      mainColumn.style.setProperty('min-width','0','important');
+      mainColumn.style.setProperty('max-width','none','important');
       var heroSection=pageHero.closest('.page-hero');
       if(heroSection) heroSection.style.setProperty('display','none','important');
     });

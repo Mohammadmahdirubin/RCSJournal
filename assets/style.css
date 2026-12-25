@@ -1771,15 +1771,17 @@ footer .rls-footer-official-logo span{display:block!important;max-width:82px!imp
 }
 
 
-/* Portraits: wait for full decode (JS adds .profile-image-decoded) and size from intrinsic ratio */
+/* Stable portrait rendering: images remain visible without waiting for a JS decode class. */
 .person-profile .profile-portrait-unified{
   display:block!important;
   height:auto!important;
   min-height:0!important;
   max-height:none!important;
   overflow:visible!important;
+  aspect-ratio:auto!important;
 }
-.person-profile .profile-portrait-unified img{
+.person-profile .profile-portrait-unified img,
+.person-profile img.profile-photo{
   display:block!important;
   width:100%!important;
   height:auto!important;
@@ -1787,10 +1789,8 @@ footer .rls-footer-official-logo span{display:block!important;max-width:82px!imp
   max-height:none!important;
   object-fit:contain!important;
   object-position:center top!important;
-  opacity:0!important;
-}
-.person-profile .profile-portrait-unified img.profile-image-decoded{
   opacity:1!important;
+  visibility:visible!important;
 }
 @media(max-width:700px){
   .person-profile .profile-portrait-unified img{max-height:none!important;}

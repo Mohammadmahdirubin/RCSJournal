@@ -324,6 +324,13 @@ else initRLS();
 (function initProfilePhotoZoom(){
   function setup(){
     document.querySelectorAll('.person-profile img').forEach(function(img){
+      /* Portraits are essential visible content: never defer their request or decode. */
+      img.loading='eager';
+      img.setAttribute('loading','eager');
+      img.decoding='sync';
+      img.setAttribute('decoding','sync');
+      if('fetchPriority' in img) img.fetchPriority='high';
+      img.setAttribute('fetchpriority','high');
       if(img.dataset.profileZoomReady) return;
       img.dataset.profileZoomReady='1';
       ['width','100%'],['height','auto'];

@@ -1734,3 +1734,38 @@ footer .rls-footer-official-logo span{display:block!important;max-width:82px!imp
 @media(prefers-reduced-motion:reduce){
   .person-profile .profile-portrait-unified img{transition:none!important;}
 }
+
+
+/* Final portrait rendering fix: prevent clipping, delayed decoding and partial-looking frames */
+.person-profile .profile-portrait-column,
+.person-profile .profile-portrait-unified{
+  height:auto!important;
+  min-height:0!important;
+  max-height:none!important;
+  overflow:visible!important;
+}
+.person-profile .profile-portrait-unified{
+  width:100%!important;
+  max-width:250px!important;
+  aspect-ratio:auto!important;
+}
+.person-profile .profile-portrait-unified img,
+.person-profile img.profile-photo{
+  display:block!important;
+  width:100%!important;
+  height:auto!important;
+  min-height:0!important;
+  max-height:none!important;
+  object-fit:contain!important;
+  object-position:center top!important;
+  opacity:1!important;
+  visibility:visible!important;
+  clip:auto!important;
+  clip-path:none!important;
+  transform-origin:center center!important;
+}
+@media(max-width:700px){
+  .person-profile .profile-portrait-unified{max-width:112px!important;}
+  .person-profile .profile-portrait-unified img,
+  .person-profile img.profile-photo{max-height:none!important;}
+}

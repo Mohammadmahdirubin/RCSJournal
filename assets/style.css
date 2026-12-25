@@ -1795,3 +1795,42 @@ footer .rls-footer-official-logo span{display:block!important;max-width:82px!imp
 @media(max-width:700px){
   .person-profile .profile-portrait-unified img{max-height:none!important;}
 }
+
+
+/* 2026-12-25: editorial profile text-flow and narrow-column safeguards */
+html[lang] .person-profile,
+html[lang] .person-profile *,
+html[lang] .profile-content,
+html[lang] .profile-data,
+html[lang] .profile-data section {
+  writing-mode: horizontal-tb !important;
+  text-orientation: mixed !important;
+  word-break: normal !important;
+  overflow-wrap: anywhere !important;
+  letter-spacing: normal;
+}
+html[lang] .person-profile,
+html[lang] .person-profile > *,
+html[lang] .person-profile .profile-content,
+html[lang] .person-profile .profile-data,
+html[lang] .person-profile .profile-data section {
+  min-width: 0 !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+}
+html[lang] .person-profile .profile-content,
+html[lang] .person-profile .profile-data {
+  width: 100% !important;
+}
+html[lang] .person-profile p,
+html[lang] .person-profile li,
+html[lang] .person-profile section,
+html[lang] .person-profile strong,
+html[lang] .person-profile a {
+  white-space: normal !important;
+  line-height: 1.8;
+}
+@media (max-width: 700px) {
+  html[lang] .person-profile { width: 100% !important; }
+  html[lang] .person-profile .profile-data { grid-template-columns: minmax(0, 1fr) !important; }
+}

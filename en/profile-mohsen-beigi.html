@@ -4,19 +4,129 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dr. Mohsen Beigi | Russian and Caucasus Studies</title>
 <meta name="description" content="Dr. Mohsen Beigi, PhD in Russian Language from the University of Tehran and Editor-in-Chief of Russian and Caucasus Studies.">
-<link rel="stylesheet" href="../assets/style.css?v=20261226-beigi-profile">
+<link rel="stylesheet" href="../assets/style.css?v=20261226-beigi-fix2">
 <style>
-.person-profile{display:grid;grid-template-columns:190px minmax(0,1fr);gap:24px;align-items:start;max-width:980px;margin:28px auto;padding:26px;background:#fff;border:1px solid #d5e1ed;border-radius:12px;box-shadow:0 5px 16px #1e465012;line-height:1.9;overflow:visible}
-.profile-portrait-unified{width:190px;height:230px;padding:5px;box-sizing:border-box;border:2px solid #c9ad84;border-radius:10px;background:#f7efe3}
-.profile-portrait-unified img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
-.profile-content{min-width:0}.person-profile h2,.person-profile h3{color:var(--accent2)}
-.profile-data{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.profile-data section{min-width:0;padding:13px;border:1px solid #d5e1ed;border-radius:8px;background:#f3f7fc;overflow-wrap:anywhere}
-.profile-data strong{display:block;color:var(--accent2);margin-bottom:4px}
-.profile-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
-.profile-links a{display:inline-block;padding:8px 13px;background:var(--accent);color:#fff;border-radius:7px;text-decoration:none}
+/* Match the responsive profile layout used on other editorial-board profiles. */
+.person-profile{
+  display:flex!important;
+  flex-direction:row!important;
+  direction:ltr!important;
+  align-items:flex-start!important;
+  gap:24px!important;
+  width:100%!important;
+  max-width:980px!important;
+  margin:28px auto!important;
+  padding:26px!important;
+  box-sizing:border-box!important;
+  background:#fff!important;
+  border:1px solid #d5e1ed!important;
+  border-radius:12px!important;
+  box-shadow:0 5px 16px #1e465012!important;
+  line-height:1.9!important;
+  overflow:visible!important;
+}
+.person-profile>.profile-portrait-unified{
+  display:block!important;
+  flex:0 0 190px!important;
+  width:190px!important;
+  max-width:190px!important;
+  height:auto!important;
+  margin:0!important;
+  padding:5px!important;
+  box-sizing:border-box!important;
+  border:2px solid #c9ad84!important;
+  border-radius:10px!important;
+  background:#f7efe3!important;
+  overflow:visible!important;
+}
+.person-profile>.profile-portrait-unified img{
+  display:block!important;
+  width:100%!important;
+  height:auto!important;
+  max-width:100%!important;
+  max-height:none!important;
+  object-fit:contain!important;
+  object-position:center top!important;
+  border:0!important;
+  border-radius:5px!important;
+  background:transparent!important;
+  padding:0!important;
+}
+.person-profile>.profile-content{
+  display:block!important;
+  flex:1 1 0%!important;
+  width:auto!important;
+  min-width:0!important;
+  max-width:none!important;
+  direction:ltr!important;
+  text-align:left!important;
+  box-sizing:border-box!important;
+}
+.person-profile>.profile-content p,
+.person-profile>.profile-content h2,
+.person-profile>.profile-content h3,
+.person-profile>.profile-content ul{
+  max-width:100%!important;
+  width:auto!important;
+  overflow-wrap:anywhere!important;
+  word-break:normal!important;
+}
+.person-profile .profile-data{
+  display:grid!important;
+  width:100%!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  gap:12px!important;
+}
+.person-profile .profile-data section{
+  min-width:0!important;
+  padding:13px!important;
+  border:1px solid #d5e1ed!important;
+  border-radius:8px!important;
+  background:#f3f7fc!important;
+  overflow-wrap:anywhere!important;
+  box-sizing:border-box!important;
+}
+.person-profile .profile-data strong{
+  display:block!important;
+  color:var(--accent2)!important;
+  margin-bottom:4px!important;
+}
+.person-profile .profile-links{
+  display:flex!important;
+  flex-wrap:wrap!important;
+  gap:10px!important;
+  margin-top:18px!important;
+}
+.person-profile .profile-links a{
+  display:inline-block!important;
+  padding:8px 13px!important;
+  background:var(--accent)!important;
+  color:#fff!important;
+  border-radius:7px!important;
+  text-decoration:none!important;
+}
 .back-link{display:inline-block;margin:8px 0 18px}
-@media(max-width:700px){.person-profile{grid-template-columns:1fr;padding:16px;gap:18px}.profile-portrait-unified{margin:0 auto;width:160px;height:195px}.profile-data{grid-template-columns:1fr}}
+@media(max-width:700px){
+  .person-profile{
+    display:flex!important;
+    flex-direction:column!important;
+    align-items:stretch!important;
+    gap:18px!important;
+    padding:16px!important;
+  }
+  .person-profile>.profile-portrait-unified{
+    flex:0 0 auto!important;
+    width:190px!important;
+    max-width:100%!important;
+    margin:0 auto!important;
+  }
+  .person-profile>.profile-content{
+    flex:1 1 auto!important;
+    width:100%!important;
+    max-width:100%!important;
+  }
+  .person-profile .profile-data{grid-template-columns:1fr!important}
+}
 </style></head>
 <body>
 <header class="site-header"><div class="rls-site-banner"><a href="../index.html"><img src="../Banner.png" alt="Russian and Caucasus Studies"></a></div><div class="container header-inner"><button class="menu-btn" aria-label="Menu">☰</button><nav class="main-nav"></nav></div></header>
@@ -25,7 +135,7 @@
 <section class="section"><div class="container content">
 <a class="back-link" href="../en/editorial-board.html">Back to Editorial Board</a>
 <article class="person-profile">
-<div class="profile-portrait-unified"><img src="../دکتر بیگی.png" alt="Dr. Mohsen Beigi" loading="eager" decoding="async"></div>
+<div class="profile-portrait-unified"><img src="../دکتر بیگی.png?v=20261226-2" alt="Dr. Mohsen Beigi" loading="eager" decoding="async"></div>
 <div class="profile-content">
 <h2>Academic and Professional Profile</h2>
 <p>Dr. Mohsen Beigi holds a PhD in Russian Language from the University of Tehran and serves as Editor-in-Chief of Russian and Caucasus Studies. His university teaching experience includes teaching at Allameh Tabataba’i University, Shahid Beheshti University and the University of Bojnord.</p>

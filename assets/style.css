@@ -1942,3 +1942,71 @@ html[lang] .person-profile a {
     height: 96px !important;
   }
 }
+
+
+/* FINAL OVERRIDE — override older high-specificity mobile word-breaking rules */
+@media screen and (max-width: 900px) {
+  html[lang] body main article.person-profile,
+  html[lang] body main article.person-profile * {
+    writing-mode: horizontal-tb !important;
+    text-orientation: mixed !important;
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
+    hyphens: manual !important;
+    letter-spacing: normal !important;
+  }
+  html[lang] body main article.person-profile {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+  }
+  html[lang] body main article.person-profile > .profile-content {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    flex: 1 1 auto !important;
+    box-sizing: border-box !important;
+  }
+  html[lang] body main article.person-profile .profile-data,
+  html[lang] body main article.person-profile .profile-data > section {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+  }
+  html[lang] body main article.person-profile p,
+  html[lang] body main article.person-profile h1,
+  html[lang] body main article.person-profile h2,
+  html[lang] body main article.person-profile h3,
+  html[lang] body main article.person-profile li,
+  html[lang] body main article.person-profile strong,
+  html[lang] body main article.person-profile a,
+  html[lang] body main article.person-profile section {
+    white-space: normal !important;
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
+    max-width: 100% !important;
+  }
+
+  html[lang] body main .board-grid,
+  html[lang] body main .board-grid > .board-card {
+    min-width: 0 !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+  html[lang] body main .board-grid .board-card-meta,
+  html[lang] body main .board-grid .board-card-info h3,
+  html[lang] body main .board-grid .board-role,
+  html[lang] body main .board-grid .board-personal-link {
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
+    white-space: normal !important;
+    min-width: 0 !important;
+  }
+}

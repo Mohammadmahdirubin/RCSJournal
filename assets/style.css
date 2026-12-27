@@ -3022,3 +3022,13 @@ html[lang] .person-profile a {
     height: 92px !important;
   }
 }
+
+
+/* Card details for the newly rebuilt personal profile pages */
+.new-profile-page .new-profile-facts section{
+ min-width:0;padding:13px 15px;border:1px solid #d5e1ed;border-radius:9px;
+ background:#f5f8fc;line-height:1.9;overflow-wrap:break-word;box-sizing:border-box;
+}
+.new-profile-page .new-profile-facts section strong{
+ display:block;margin-bottom:4px;color:var(--accent2);font-weight:800;
+}

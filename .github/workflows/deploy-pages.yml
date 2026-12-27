@@ -78,7 +78,7 @@ jobs:
               image.convert('RGB').save(target, 'JPEG', quality=82, optimize=True, progressive=False)
           with Image.open(target) as check:
               check.verify()
-          page = Path('profile-zeinab-moazzenzade.html')
+          page = Path('profile-zeinab-moazzenzade-new.html')
           html = page.read_text(encoding='utf-8')
           jpeg_data = base64.b64encode(target.read_bytes()).decode('ascii')
           html, count = re.subn(r'src="data:image/png;base64,[^"]+"', 'src="data:image/jpeg;base64,' + jpeg_data + '"', html, count=1)

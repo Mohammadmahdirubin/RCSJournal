@@ -2010,3 +2010,22 @@ html[lang] .person-profile a {
     min-width: 0 !important;
   }
 }
+
+
+/* Editorial leadership role emphasis — all language versions */
+.board-card-info .board-card-meta:first-of-type,
+.editorial-role-highlight {
+  color: #a61b1b !important;
+  font-weight: 800 !important;
+  background: #fff1f1;
+  border: 1px solid #f3caca;
+  border-radius: 8px;
+  padding: 8px 11px;
+  display: inline-block;
+  line-height: 1.8;
+}
+.editorial-role-highlight strong { color: #8f1515 !important; font-weight: 900 !important; }
+@media (max-width: 640px) {
+  .board-card-info .board-card-meta:first-of-type,
+  .editorial-role-highlight { max-width: 100%; box-sizing: border-box; }
+}

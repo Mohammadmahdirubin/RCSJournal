@@ -2598,3 +2598,196 @@ html[lang] .person-profile a {
     box-sizing: border-box !important;
   }
 }
+
+ 
+/* RCS mobile layout final: real device width, stable cards, natural text flow */
+@media screen and (max-width: 760px) {
+  html, body {
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow-x: hidden !important;
+  }
+  body main .container {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Editorial board: one card per row, portrait beside a full-width text column. */
+  html body main .board-grid {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    gap: 14px !important;
+  }
+  html body main .board-grid > .board-card {
+    display: grid !important;
+    grid-template-columns: 88px minmax(0, 1fr) !important;
+    align-items: start !important;
+    gap: 12px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    padding: 12px !important;
+    box-sizing: border-box !important;
+  }
+  html body main .board-grid > .board-card > .board-card-photo {
+    width: 88px !important;
+    max-width: 88px !important;
+    height: 108px !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    overflow: hidden !important;
+    box-sizing: border-box !important;
+  }
+  html body main .board-grid > .board-card > .board-card-photo img {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: 100% !important;
+    object-fit: cover !important;
+  }
+  html body main .board-grid > .board-card > .board-card-info {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    text-align: start !important;
+    overflow: visible !important;
+    box-sizing: border-box !important;
+  }
+  html body main .board-grid .board-card-info h3,
+  html body main .board-grid .board-card-info .board-card-meta,
+  html body main .board-grid .board-card-info .board-personal-link {
+    display: block !important;
+    width: auto !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    white-space: normal !important;
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
+    writing-mode: horizontal-tb !important;
+    text-align: start !important;
+    line-height: 1.7 !important;
+    box-sizing: border-box !important;
+  }
+  html body main .board-grid .board-card-info h3 {
+    font-size: 15px !important;
+    margin: 0 0 5px !important;
+  }
+  html body main .board-grid .board-card-info .board-role-text {
+    color: #a61b1b !important;
+    font-weight: 800 !important;
+    background: transparent !important;
+    border: 0 !important;
+    padding: 0 !important;
+    margin: 0 0 5px !important;
+  }
+
+  /* Personal profile: stack portrait and text; never squeeze the text column. */
+  html body main article.person-profile {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    margin: 16px auto !important;
+    padding: 16px !important;
+    gap: 16px !important;
+    box-sizing: border-box !important;
+    overflow: visible !important;
+  }
+  html body main article.person-profile > .profile-portrait-unified,
+  html body main article.person-profile > .portrait,
+  html body main article.person-profile > img {
+    display: block !important;
+    position: static !important;
+    float: none !important;
+    flex: 0 0 auto !important;
+    width: min(168px, 48vw) !important;
+    max-width: 168px !important;
+    min-width: 0 !important;
+    height: auto !important;
+    margin: 0 auto !important;
+    align-self: center !important;
+    box-sizing: border-box !important;
+  }
+  html body main article.person-profile > .profile-portrait-unified img,
+  html body main article.person-profile > .portrait img {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    max-height: 280px !important;
+    object-fit: contain !important;
+  }
+  html body main article.person-profile > .profile-content,
+  html body main article.person-profile .profile-layout,
+  html body main article.person-profile .profile-main {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    box-sizing: border-box !important;
+  }
+  html body main article.person-profile .profile-data {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    gap: 10px !important;
+    box-sizing: border-box !important;
+  }
+  html body main article.person-profile .profile-data > section {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+  }
+  html body main article.person-profile h1,
+  html body main article.person-profile h2,
+  html body main article.person-profile h3,
+  html body main article.person-profile p,
+  html body main article.person-profile li,
+  html body main article.person-profile section,
+  html body main article.person-profile a,
+  html body main article.person-profile strong {
+    max-width: 100% !important;
+    min-width: 0 !important;
+    white-space: normal !important;
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
+    writing-mode: horizontal-tb !important;
+    text-align: start !important;
+    box-sizing: border-box !important;
+  }
+  html body main article.person-profile p,
+  html body main article.person-profile li,
+  html body main article.person-profile section {
+    line-height: 1.85 !important;
+  }
+}
+@media screen and (max-width: 380px) {
+  html body main .board-grid > .board-card {
+    grid-template-columns: 76px minmax(0, 1fr) !important;
+    gap: 9px !important;
+    padding: 10px !important;
+  }
+  html body main .board-grid > .board-card > .board-card-photo {
+    width: 76px !important;
+    max-width: 76px !important;
+    height: 96px !important;
+  }
+  html body main article.person-profile { padding: 13px !important; }
+}

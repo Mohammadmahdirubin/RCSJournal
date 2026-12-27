@@ -1,0 +1,36 @@
+/* RCS mobile layout prototype — derived from the responsive spacing and navigation principles used in RLS. Desktop rules are intentionally untouched. */
+.preview-ribbon{margin:0;padding:7px 14px;text-align:center;background:#fff2d8;color:#65491f;border-bottom:1px solid #d9c29a;font:700 12px/1.6 inherit}
+@media screen and (max-width:760px){
+ html,body{width:100%!important;max-width:100%!important;overflow-x:hidden!important}
+ body.rcs-mobile-preview .container{width:100%!important;max-width:100%!important;margin-inline:auto!important;padding-inline:18px!important;box-sizing:border-box!important}
+ body.rcs-mobile-preview .site-header,body.rcs-mobile-preview .site-header>.rls-site-banner{width:100%!important;max-width:100%!important;overflow:visible!important}
+ body.rcs-mobile-preview .site-header>.rls-site-banner img{display:block!important;width:100%!important;height:auto!important;max-height:none!important;object-fit:contain!important}
+ body.rcs-mobile-preview .site-header>.header-inner{width:100%!important;min-height:58px!important;box-sizing:border-box!important;gap:10px!important}
+ body.rcs-mobile-preview .site-header .main-nav{display:none!important}
+ body.rcs-mobile-preview .site-header .menu-btn{display:flex!important}
+ body.rcs-mobile-preview.nav-open .site-header .main-nav,body.rcs-mobile-preview .site-header.nav-open .main-nav{display:flex!important;position:absolute!important;left:0!important;right:0!important;top:100%!important;width:100%!important;max-width:100%!important;flex-direction:column!important;align-items:stretch!important;box-sizing:border-box!important;z-index:500!important}
+ body.rcs-mobile-preview main .person-profile{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:16px!important;width:100%!important;max-width:100%!important;min-width:0!important;margin:16px auto!important;padding:14px!important;box-sizing:border-box!important;overflow:visible!important}
+ body.rcs-mobile-preview main .person-profile>.profile-portrait-unified{display:block!important;position:static!important;float:none!important;flex:0 0 auto!important;width:min(170px,56vw)!important;max-width:170px!important;height:auto!important;margin:0 auto!important;align-self:center!important;box-sizing:border-box!important}
+ body.rcs-mobile-preview main .person-profile>.profile-portrait-unified img{display:block!important;width:100%!important;height:auto!important;max-width:100%!important;max-height:none!important;object-fit:contain!important}
+ body.rcs-mobile-preview main .person-profile>.profile-content{display:block!important;position:static!important;flex:1 1 auto!important;width:100%!important;max-width:100%!important;min-width:0!important;margin:0!important;padding:0!important;box-sizing:border-box!important;text-align:inherit!important}
+ body.rcs-mobile-preview main .person-profile .profile-data{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:10px!important;width:100%!important;max-width:100%!important;min-width:0!important}
+ body.rcs-mobile-preview main .person-profile .profile-data>section{width:100%!important;max-width:100%!important;min-width:0!important;box-sizing:border-box!important}
+ body.rcs-mobile-preview main .person-profile .profile-content p,
+ body.rcs-mobile-preview main .person-profile .profile-content h2,
+ body.rcs-mobile-preview main .person-profile .profile-content h3,
+ body.rcs-mobile-preview main .person-profile .profile-content li,
+ body.rcs-mobile-preview main .person-profile .profile-data section{max-width:100%!important;min-width:0!important;white-space:normal!important;word-break:normal!important;overflow-wrap:break-word!important;line-height:1.9!important;box-sizing:border-box!important}
+ body.rcs-mobile-preview main .board-grid{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:13px!important;width:100%!important;max-width:100%!important;min-width:0!important}
+ body.rcs-mobile-preview main .board-grid>.board-card{display:grid!important;grid-template-columns:96px minmax(0,1fr)!important;gap:12px!important;align-items:start!important;width:100%!important;max-width:100%!important;min-width:0!important;padding:12px!important;box-sizing:border-box!important}
+ body.rcs-mobile-preview main .board-grid>.board-card>.board-card-photo{display:block!important;width:96px!important;height:118px!important;max-width:96px!important;min-width:0!important;margin:0!important;overflow:hidden!important;box-sizing:border-box!important}
+ body.rcs-mobile-preview main .board-grid>.board-card>.board-card-photo img{display:block!important;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;object-fit:contain!important;object-position:center!important;transform:none!important}
+ body.rcs-mobile-preview main .board-grid>.board-card>.board-card-info{display:flex!important;flex-direction:column!important;align-items:flex-start!important;width:100%!important;max-width:100%!important;min-width:0!important;padding:0!important;overflow:visible!important;box-sizing:border-box!important}
+ body.rcs-mobile-preview main .board-grid .board-card-info h3{font-size:15px!important;line-height:1.65!important;margin:0 0 5px!important;overflow-wrap:break-word!important}
+ body.rcs-mobile-preview main .board-grid .board-card-meta{display:block!important;width:100%!important;max-width:100%!important;min-width:0!important;font-size:13px!important;line-height:1.75!important;white-space:normal!important;word-break:normal!important;overflow-wrap:break-word!important;margin:3px 0!important;box-sizing:border-box!important}
+ body.rcs-mobile-preview main .board-grid .board-personal-link{display:inline-block!important;margin-top:8px!important;font-size:13px!important}
+}
+@media screen and (max-width:380px){
+ body.rcs-mobile-preview main .board-grid>.board-card{grid-template-columns:82px minmax(0,1fr)!important;gap:9px!important;padding:10px!important}
+ body.rcs-mobile-preview main .board-grid>.board-card>.board-card-photo{width:82px!important;height:104px!important;max-width:82px!important}
+ body.rcs-mobile-preview main .person-profile{padding:12px!important}
+}

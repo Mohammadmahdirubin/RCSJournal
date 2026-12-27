@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>صفحه شخصی | مطالعات روسیه و قفقاز</title>
-<link rel="stylesheet" href="assets/style.css?v=rls-mobile-fix-20261227-02">
+<link rel="stylesheet" href="assets/style.css?v=rcs-final-mobile-20261227-04">
 <meta name="description" content="پروفایل شخصی و اطلاعات علمی">
 <style>
 .person-profile{max-width:900px;margin:28px auto;padding:26px;background:#fff;border:1px solid #d5e1ed;border-radius:12px;box-shadow:0 5px 16px #1e465012;line-height:1.9}
@@ -45,10 +45,82 @@
  html body main .person-profile p,html body main .person-profile h1,html body main .person-profile h2,html body main .person-profile h3,html body main .person-profile li,html body main .person-profile section,html body main .person-profile a{max-width:100%!important;min-width:0!important;white-space:normal!important;overflow-wrap:anywhere!important;word-break:normal!important;box-sizing:border-box!important}
 }
 </style>
+<style id="rcs-final-mobile-profile-override">
+@media screen and (max-width: 1200px) {
+  html body main article.person-profile {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-auto-flow: row !important;
+    align-items: start !important;
+    justify-items: stretch !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+    padding: 16px !important;
+    gap: 18px !important;
+  }
+  html body main article.person-profile > .profile-portrait-unified {
+    grid-column: 1 / -1 !important;
+    grid-row: 1 !important;
+    justify-self: center !important;
+    align-self: start !important;
+    float: none !important;
+    position: relative !important;
+    width: min(170px, 60vw) !important;
+    max-width: 170px !important;
+    height: 195px !important;
+    margin: 0 auto !important;
+  }
+  html body main article.person-profile > .profile-content {
+    grid-column: 1 / -1 !important;
+    grid-row: 2 !important;
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  html body main article.person-profile .profile-data {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+  html body main article.person-profile p,
+  html body main article.person-profile section,
+  html body main article.person-profile h1,
+  html body main article.person-profile h2,
+  html body main article.person-profile h3,
+  html body main article.person-profile a,
+  html body main article.person-profile strong {
+    width: auto !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    float: none !important;
+    white-space: normal !important;
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
+    writing-mode: horizontal-tb !important;
+    box-sizing: border-box !important;
+  }
+  html body main article.person-profile .editorial-role-highlight {
+    display: block !important;
+    width: 100% !important;
+    color: #a61b1b !important;
+    background: transparent !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+  }
+}
+</style>
 </head><body>
 <header class="site-header"><div class="rls-site-banner"><a href="index.html"><img src="Banner.png" alt="مطالعات روسیه و قفقاز"></a></div><div class="container header-inner"><button class="menu-btn" aria-label="منو">☰</button><nav class="main-nav"></nav></div></header>
 <main><section class="page-hero"><div class="container"><div class="eyebrow">صفحه شخصی</div><h1>ثمین بابازاده</h1></div></section>
-<section class="section"><div class="container content"><a class="back-link" href="editorial-board.html">بازگشت به هیئت تحریریه</a><article class="person-profile" id="samin"><div class="profile-portrait-unified"><img src="ثمین بابازاده.jpg" alt="ثمین بابازاده" loading="lazy"></div><div class="profile-content"><p class="editorial-role-highlight"><strong>سمت در نشریه مطالعات روسیه و قفقاز:</strong> دبیر اجرایی</p>
+<section class="section"><div class="container content"><a class="back-link" href="editorial-board.html">بازگشت به هیئت تحریریه</a><article class="person-profile" id="samin"><div class="profile-portrait-unified"><img src="ثمین بابازاده.jpg" alt="ثمین بابازاده" loading="lazy"></div><div class="profile-content"><p class="editorial-role-highlight">دبیر اجرایی</p>
 <p>روزنامه‌نگار و پژوهشگر</p>
 <div class="profile-data">
 <section><strong>تحصیلات</strong>کارشناسی زبان روسی · کارشناسی ارشد مطالعات منطقه‌ای (آسیای مرکزی و قفقاز)</section>

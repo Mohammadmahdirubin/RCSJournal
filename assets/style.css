@@ -2031,3 +2031,89 @@ html[lang] .person-profile a {
  html[lang] body main article.person-profile .profile-data>section{display:block!important;width:100%!important;max-width:100%!important;min-width:0!important;box-sizing:border-box!important;overflow-wrap:break-word!important}
  html[lang] body main article.person-profile p,html[lang] body main article.person-profile h1,html[lang] body main article.person-profile h2,html[lang] body main article.person-profile h3,html[lang] body main article.person-profile li,html[lang] body main article.person-profile strong,html[lang] body main article.person-profile a{max-width:100%!important;min-width:0!important;white-space:normal!important;overflow-wrap:break-word!important;word-break:normal!important;box-sizing:border-box!important}
 }
+
+
+/* Mobile profile repair — force a true single-column layout on narrow screens. */
+@media screen and (max-width: 900px) {
+  html body main article.person-profile {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-auto-flow: row !important;
+    align-items: start !important;
+    justify-items: stretch !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    gap: 18px !important;
+    padding: 16px !important;
+    box-sizing: border-box !important;
+    overflow: visible !important;
+  }
+  html body main article.person-profile > .profile-portrait-unified,
+  html body main article.person-profile > .portrait,
+  html body main article.person-profile > img {
+    grid-column: 1 / -1 !important;
+    justify-self: center !important;
+    display: block !important;
+    width: min(190px, 72vw) !important;
+    max-width: 190px !important;
+    min-width: 0 !important;
+    height: auto !important;
+    margin: 0 auto 8px !important;
+    box-sizing: border-box !important;
+  }
+  html body main article.person-profile > .profile-content {
+    grid-column: 1 / -1 !important;
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    box-sizing: border-box !important;
+  }
+  html body main article.person-profile .editorial-role-highlight,
+  html body main article.person-profile .profile-content > p.editorial-role-highlight,
+  html body main article.person-profile .profile-data > section.editorial-role-highlight {
+    display: block !important;
+    width: auto !important;
+    max-width: 100% !important;
+    color: #a61b1b !important;
+    background: transparent !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: 12px 0 !important;
+    white-space: normal !important;
+    overflow-wrap: anywhere !important;
+    word-break: normal !important;
+    box-sizing: border-box !important;
+  }
+  html body main article.person-profile .profile-data {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    gap: 10px !important;
+    box-sizing: border-box !important;
+  }
+  html body main article.person-profile .profile-data > section,
+  html body main article.person-profile p,
+  html body main article.person-profile h1,
+  html body main article.person-profile h2,
+  html body main article.person-profile h3,
+  html body main article.person-profile li,
+  html body main article.person-profile a,
+  html body main article.person-profile strong {
+    width: auto !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    white-space: normal !important;
+    overflow-wrap: anywhere !important;
+    word-break: normal !important;
+    writing-mode: horizontal-tb !important;
+    box-sizing: border-box !important;
+  }
+}

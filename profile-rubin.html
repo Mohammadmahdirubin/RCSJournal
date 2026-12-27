@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>صفحه شخصی | مطالعات روسیه و قفقاز</title>
-<link rel="stylesheet" href="assets/style.css?v=rls-mobile-fix-20261227-02">
+<link rel="stylesheet" href="assets/style.css?v=rcs-final-mobile-20261227-04">
 <meta name="description" content="پروفایل شخصی و اطلاعات علمی">
 
 
@@ -140,6 +140,78 @@
  html body main .person-profile>.profile-content{display:block!important;flex:1 1 100%!important;width:100%!important;max-width:100%!important;min-width:0!important;box-sizing:border-box!important;direction:inherit!important}
  html body main .person-profile .profile-data{display:grid!important;grid-template-columns:minmax(0,1fr)!important;width:100%!important;min-width:0!important}
  html body main .person-profile p,html body main .person-profile h1,html body main .person-profile h2,html body main .person-profile h3,html body main .person-profile li,html body main .person-profile section,html body main .person-profile a{max-width:100%!important;min-width:0!important;white-space:normal!important;overflow-wrap:anywhere!important;word-break:normal!important;box-sizing:border-box!important}
+}
+</style>
+<style id="rcs-final-mobile-profile-override">
+@media screen and (max-width: 1200px) {
+  html body main article.person-profile {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-auto-flow: row !important;
+    align-items: start !important;
+    justify-items: stretch !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+    padding: 16px !important;
+    gap: 18px !important;
+  }
+  html body main article.person-profile > .profile-portrait-unified {
+    grid-column: 1 / -1 !important;
+    grid-row: 1 !important;
+    justify-self: center !important;
+    align-self: start !important;
+    float: none !important;
+    position: relative !important;
+    width: min(170px, 60vw) !important;
+    max-width: 170px !important;
+    height: 195px !important;
+    margin: 0 auto !important;
+  }
+  html body main article.person-profile > .profile-content {
+    grid-column: 1 / -1 !important;
+    grid-row: 2 !important;
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  html body main article.person-profile .profile-data {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+  html body main article.person-profile p,
+  html body main article.person-profile section,
+  html body main article.person-profile h1,
+  html body main article.person-profile h2,
+  html body main article.person-profile h3,
+  html body main article.person-profile a,
+  html body main article.person-profile strong {
+    width: auto !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    float: none !important;
+    white-space: normal !important;
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
+    writing-mode: horizontal-tb !important;
+    box-sizing: border-box !important;
+  }
+  html body main article.person-profile .editorial-role-highlight {
+    display: block !important;
+    width: 100% !important;
+    color: #a61b1b !important;
+    background: transparent !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+  }
 }
 </style>
 </head><body>

@@ -49,3 +49,37 @@
  html body main section.section .container.content > article.person-profile{padding:12px!important}
  html body main section.section .container.content > article.person-profile > .profile-portrait-unified{width:min(155px,54vw)!important}
 }
+
+/* English and Russian profile pages: enforce LTR reading order and alignment. */
+html[lang="en"] .new-profile-page .new-profile-card,
+html[lang="ru"] .new-profile-page .new-profile-card{
+ direction:ltr!important;
+}
+html[lang="en"] .new-profile-page .new-profile-content,
+html[lang="ru"] .new-profile-page .new-profile-content{
+ direction:ltr!important;
+ text-align:left!important;
+}
+html[lang="en"] .new-profile-page .new-profile-content h2,
+html[lang="en"] .new-profile-page .new-profile-content h3,
+html[lang="en"] .new-profile-page .new-profile-content p,
+html[lang="en"] .new-profile-page .new-profile-content li,
+html[lang="en"] .new-profile-page .new-profile-fact,
+html[lang="ru"] .new-profile-page .new-profile-content h2,
+html[lang="ru"] .new-profile-page .new-profile-content h3,
+html[lang="ru"] .new-profile-page .new-profile-content p,
+html[lang="ru"] .new-profile-page .new-profile-content li,
+html[lang="ru"] .new-profile-page .new-profile-fact{
+ direction:ltr!important;
+ text-align:left!important;
+}
+html[lang="en"] .new-profile-page .new-profile-content ul,
+html[lang="ru"] .new-profile-page .new-profile-content ul{
+ padding-left:24px!important;
+ padding-right:0!important;
+}
+html[lang="en"] .new-profile-page .new-profile-content li,
+html[lang="ru"] .new-profile-page .new-profile-content li{
+ padding-left:2px!important;
+ padding-right:0!important;
+}

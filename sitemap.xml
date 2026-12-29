@@ -96,6 +96,21 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://rcsjournal.ir/profile-rezvaneh-nemati.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://rcsjournal.ir/en/profile-rezvaneh-nemati.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://rcsjournal.ir/ru/profile-rezvaneh-nemati.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://rcsjournal.ir/editorial-board.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
